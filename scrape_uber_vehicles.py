@@ -490,6 +490,26 @@ def run():
         print("but the existing file already has data. Leaving the file untouched.")
         return
 
+    # ----------------------------------------------------------------------
+    # PRESERVE ENRICHMENT DATA (fueleco)
+    # If previous_data exists and has {"fueleco": ...} enriched data for 
+    # models we just scraped, migrate that fuel economy data into new_data 
+    # instead of blowing it away so the user doesn't lose their data!
+    # ----------------------------------------------------------------------
+    if previous_data and previous_data.get("by_make"):
+        for make, models in new_data["by_make"].items():
+            prev_make = previous_data["by_make"].get(make, {})
+            for model, new_eligibility in list(models.items()):
+                prev_model_data = prev_make.get(model)
+                
+                # If the previous payload for this model was upgraded to a dict by 
+                # the enrichment script, copy over its 'fueleco' value
+                if isinstance(prev_model_data, dict) and "fueleco" in prev_model_data:
+                    models[model] = {
+                        "eligibility": new_eligibility,
+                        "fueleco": prev_model_data.get("fueleco")
+                    }
+
     save_current_run(new_data, DATA_FILE)
 
     # ======================================================================
