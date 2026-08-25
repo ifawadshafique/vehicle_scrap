@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+venv/
+env/
+# Temporary debug files
+debug_gvg_results*
+gvg_debug*
+js_debug.json
+test_lookup.py
+test_results.txt
+test_table.txt
+test_lookup_before_table*
+# It's usually good to keep data, but we can put it in git if the user wants - I'll let data files be pushed.

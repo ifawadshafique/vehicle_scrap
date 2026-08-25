@@ -1,0 +1,2589 @@
+{
+  "scraped_at": "2026-08-25T15:46:05.565321",
+  "by_make": {
+    "Alfa Romeo": {
+      "159": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "Stelvio": {
+        "eligibility": "2011 (UberX) / 2019 (Black Intercity, Comfort, Black)",
+        "fueleco": "7.0–10.2 L/100km"
+      },
+      "Giulia": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": "6.1–8.2 L/100km"
+      },
+      "Tonale": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": "1.5–5.6 L/100km"
+      },
+      "Giulietta": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      }
+    },
+    "Audi": {
+      "A6": {
+        "eligibility": "2011 (UberX) / 2019 (Black Intercity, Comfort, Black)",
+        "fueleco": "6.2–7.5 L/100km"
+      },
+      "A6 Avant": {
+        "eligibility": "2011 (UberX) / 2019 (Black Intercity, Comfort, Black)",
+        "fueleco": "6.2–7.5 L/100km"
+      },
+      "A7": {
+        "eligibility": "2011 (UberX) / 2019 (Black Intercity, Comfort, Black)",
+        "fueleco": "5.9–7.5 L/100km"
+      },
+      "A8": {
+        "eligibility": "2011 (UberX) / 2019 (Black Intercity, Comfort, Black)",
+        "fueleco": "5.9–8.3 L/100km"
+      },
+      "A8 L": {
+        "eligibility": "2011 (UberX) / 2019 (Black Intercity, Comfort, Black)",
+        "fueleco": "6.0 L/100km"
+      },
+      "e-tron": {
+        "eligibility": "2011 (UberX, Electric) / 2019 (Black Intercity, Comfort, Comfort Electric, Black)",
+        "fueleco": "0.0 L/100km"
+      },
+      "E-Tron GT": {
+        "eligibility": "2011 (UberX, Electric) / 2019 (Black Intercity, Comfort, Comfort Electric, Black)",
+        "fueleco": "0.0 L/100km"
+      },
+      "Q5": {
+        "eligibility": "2011 (UberX) / 2019 (Black Intercity, Comfort, Black)",
+        "fueleco": "2.0–8.0 L/100km"
+      },
+      "Q6 e-tron": {
+        "eligibility": "2011 (UberX, Electric) / 2019 (Black Intercity, Comfort, Comfort Electric, Black)",
+        "fueleco": "0.0 L/100km"
+      },
+      "Q7": {
+        "eligibility": "2011 (UberXL, UberX) / 2019 (Black Intercity, Comfort, Black)",
+        "fueleco": "5.9–9.4 L/100km"
+      },
+      "Q8": {
+        "eligibility": "2011 (UberX, Electric) / 2019 (Black Intercity, Comfort, Comfort Electric, Black)",
+        "fueleco": "0.0–9.2 L/100km"
+      },
+      "Q8 e-tron": {
+        "eligibility": "2011 (UberX, Electric) / 2019 (Black Intercity, Comfort, Comfort Electric, Black)",
+        "fueleco": "0.0 L/100km"
+      },
+      "RS 5 Sportback": {
+        "eligibility": "2011 (UberX) / 2019 (Black Intercity, Comfort, Black)",
+        "fueleco": "9.4 L/100km"
+      },
+      "RS 6": {
+        "eligibility": "2011 (UberX) / 2019 (Black Intercity, Comfort, Black)",
+        "fueleco": "16.2–16.3 L/100km"
+      },
+      "S6": {
+        "eligibility": "2011 (UberX) / 2019 (Black Intercity, Comfort, Black)",
+        "fueleco": "8.4 L/100km"
+      },
+      "S7": {
+        "eligibility": "2011 (UberX) / 2019 (Black Intercity, Comfort, Black)",
+        "fueleco": "8.5 L/100km"
+      },
+      "S8": {
+        "eligibility": "2011 (UberX) / 2019 (Black Intercity, Comfort, Black)",
+        "fueleco": "10.4–11.1 L/100km"
+      },
+      "SQ5": {
+        "eligibility": "2011 (UberX) / 2019 (Black Intercity, Comfort, Black)",
+        "fueleco": "6.6–9.2 L/100km"
+      },
+      "SQ7": {
+        "eligibility": "2011 (UberXL, UberX) / 2019 (Black Intercity, Comfort, Black)",
+        "fueleco": "7.2–8.6 L/100km"
+      },
+      "A4": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": "4.5–7.1 L/100km"
+      },
+      "A4 Avant": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": "5.6–7.3 L/100km"
+      },
+      "A5": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": "2.6–7.5 L/100km"
+      },
+      "A5 Sportback": {
+        "eligibility": "2019 (Comfort)",
+        "fueleco": "4.8–7.1 L/100km"
+      },
+      "Q3": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": "6.9–10.1 L/100km"
+      },
+      "Q4 e-tron": {
+        "eligibility": "2011 (UberX, Electric) / 2019 (Comfort, Comfort Electric)",
+        "fueleco": "0.0 L/100km"
+      },
+      "RS 3": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": "8.2–8.7 L/100km"
+      },
+      "RS 4": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": "7.5–8.6 L/100km"
+      },
+      "RS 5": {
+        "eligibility": "2019 (Comfort)",
+        "fueleco": "8.8 L/100km"
+      },
+      "RS 7": {
+        "eligibility": "2019 (Comfort)",
+        "fueleco": "16.1–16.3 L/100km"
+      },
+      "RS Q3": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": "8.4–8.9 L/100km"
+      },
+      "S3": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": "6.5–7.3 L/100km"
+      },
+      "S4": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": "7.5–8.6 L/100km"
+      },
+      "S5": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": "8.8 L/100km"
+      },
+      "S5 Sportback": {
+        "eligibility": "2019 (Comfort)",
+        "fueleco": "7.7–8.8 L/100km"
+      },
+      "SQ8": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": "7.8–11.9 L/100km"
+      },
+      "A1": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": "5.2–7.2 L/100km"
+      },
+      "A3": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": "4.8–6.6 L/100km"
+      },
+      "A3 Sportback": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": "1.6–6.8 L/100km"
+      },
+      "Q2": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": "4.9–7.0 L/100km"
+      }
+    },
+    "BMW": {
+      "5-series": {
+        "eligibility": "2011 (UberX) / 2019 (Black Intercity, Comfort, Black)",
+        "fueleco": "0.0–10.7 L/100km"
+      },
+      "5-series Gran Turismo": {
+        "eligibility": "2011 (UberX) / 2019 (Black Intercity, Comfort, Black)",
+        "fueleco": "0.0–10.7 L/100km"
+      },
+      "6-series": {
+        "eligibility": "2011 (UberX) / 2019 (Black Intercity, Comfort, Black)",
+        "fueleco": "5.5–10.3 L/100km"
+      },
+      "6-series Gran Coupe": {
+        "eligibility": "2011 (UberX) / 2019 (Black Intercity, Comfort, Black)",
+        "fueleco": "5.5–10.3 L/100km"
+      },
+      "7-series": {
+        "eligibility": "2011 (UberX) / 2019 (Black Intercity, Comfort, Black)",
+        "fueleco": "0.0–13.0 L/100km"
+      },
+      "Alpina B5": {
+        "eligibility": "2011 (UberX) / 2019 (Black Intercity, Comfort, Black)",
+        "fueleco": "6.5–12.3 L/100km"
+      },
+      "Alpina B7": {
+        "eligibility": "2011 (UberX) / 2019 (Black Intercity, Comfort, Black)",
+        "fueleco": "6.5–12.3 L/100km"
+      },
+      "i5": {
+        "eligibility": "2011 (UberX, Electric) / 2019 (Black Intercity, Comfort, Comfort Electric, Black)",
+        "fueleco": null
+      },
+      "i7": {
+        "eligibility": "2011 (UberX, Electric) / 2019 (Black Intercity, Comfort, Comfort Electric, Black)",
+        "fueleco": null
+      },
+      "iX": {
+        "eligibility": "2011 (UberX, Electric) / 2019 (Black Intercity, Comfort, Comfort Electric, Black)",
+        "fueleco": "0.0 L/100km"
+      },
+      "iX3": {
+        "eligibility": "2011 (UberX, Electric) / 2019 (Black Intercity, Comfort, Comfort Electric, Black)",
+        "fueleco": "0.0 L/100km"
+      },
+      "M5": {
+        "eligibility": "2011 (UberX) / 2019 (Black Intercity, Comfort, Black)",
+        "fueleco": null
+      },
+      "M6 Gran Coupe": {
+        "eligibility": "2011 (UberX) / 2019 (Black Intercity, Comfort, Black)",
+        "fueleco": null
+      },
+      "X3": {
+        "eligibility": "2011 (UberX) / 2019 (Black Intercity, Comfort, Black)",
+        "fueleco": "0.0–10.7 L/100km"
+      },
+      "X4": {
+        "eligibility": "2011 (UberX) / 2019 (Black Intercity, Comfort, Black)",
+        "fueleco": "7.3–10.7 L/100km"
+      },
+      "X5": {
+        "eligibility": "2011 (UberXL, UberX) / 2019 (Black Intercity, Comfort, Black)",
+        "fueleco": "1.9–12.5 L/100km"
+      },
+      "X6": {
+        "eligibility": "2011 (UberX) / 2019 (Black Intercity, Comfort, Black)",
+        "fueleco": "7.1–12.5 L/100km"
+      },
+      "X7": {
+        "eligibility": "2011 (UberXL, UberX) / 2019 (Black Intercity, Comfort, Black)",
+        "fueleco": "7.3–12.2 L/100km"
+      },
+      "3-series": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": "2.1–10.4 L/100km"
+      },
+      "4-series": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": "0.0–10.4 L/100km"
+      },
+      "4-series Gran Coupe": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": "0.0–10.4 L/100km"
+      },
+      "i4": {
+        "eligibility": "2011 (UberX, Electric) / 2019 (Comfort, Comfort Electric)",
+        "fueleco": null
+      },
+      "iX1": {
+        "eligibility": "2011 (UberX, Electric) / 2019 (Comfort, Comfort Electric)",
+        "fueleco": "0.0 L/100km"
+      },
+      "ix2": {
+        "eligibility": "2011 (UberX, Electric) / 2019 (Comfort, Comfort Electric)",
+        "fueleco": "0.0 L/100km"
+      },
+      "M3": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "X1": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": "0.0–7.8 L/100km"
+      },
+      "1-series": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": "6.4–7.8 L/100km"
+      },
+      "2-series": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": "4.1–10.2 L/100km"
+      },
+      "2-series Gran Coupe": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": "4.1–10.2 L/100km"
+      },
+      "i3": {
+        "eligibility": "2011 (UberX, Electric)",
+        "fueleco": "0.0–0.7 L/100km"
+      },
+      "X2": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": "5.1–7.8 L/100km"
+      }
+    },
+    "BYD": {
+      "Atto 3": {
+        "eligibility": "2011 (UberX, Electric) / 2019 (Comfort, Comfort Electric)",
+        "fueleco": "0.0 L/100km"
+      },
+      "Seal": {
+        "eligibility": "2011 (UberX, Electric) / 2019 (Comfort, Comfort Electric)",
+        "fueleco": "0.0 L/100km"
+      },
+      "Seal 06": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": "0.0 L/100km"
+      },
+      "Sealion 05": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": "0.0 L/100km"
+      },
+      "Sealion 6": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": "0.8–1.4 L/100km"
+      },
+      "SEALION 7": {
+        "eligibility": "2011 (UberX, Electric) / 2019 (Comfort, Comfort Electric)",
+        "fueleco": "0.0 L/100km"
+      },
+      "Sealion 8": {
+        "eligibility": "2011 (UberXL, UberX) / 2019 (Comfort)",
+        "fueleco": "1.0–1.1 L/100km"
+      },
+      "ATTO 1": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": "0.0 L/100km"
+      },
+      "Dolphin": {
+        "eligibility": "2011 (UberX, Electric)",
+        "fueleco": "0.0 L/100km"
+      },
+      "Shark 6": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": "1.2–2.0 L/100km"
+      }
+    },
+    "Bentley": {
+      "Bentayga": {
+        "eligibility": "2011 (UberX) / 2019 (Black Intercity, Comfort, Black)",
+        "fueleco": "11.4 L/100km"
+      },
+      "Flying Spur": {
+        "eligibility": "2011 (UberX) / 2019 (Black Intercity, Comfort, Black)",
+        "fueleco": "10.9 L/100km"
+      },
+      "Mulsanne": {
+        "eligibility": "2011 (UberX) / 2019 (Black Intercity, Comfort, Black)",
+        "fueleco": "15.0 L/100km"
+      }
+    },
+    "Cadillac": {
+      "LYRIQ": {
+        "eligibility": "2011 (UberX, Electric) / 2019 (Black Intercity, Comfort, Comfort Electric, Black)",
+        "fueleco": null
+      },
+      "VISTIQ": {
+        "eligibility": "2011 (UberXL, UberX, Electric) / 2019 (Black Intercity, Comfort, Comfort Electric, Black)",
+        "fueleco": null
+      }
+    },
+    "Chery": {
+      "Tiggo 7": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": "6.9 L/100km"
+      },
+      "Tiggo 7 Pro": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": "6.9 L/100km"
+      },
+      "Tiggo 8": {
+        "eligibility": "2011 (UberXL, UberX) / 2019 (Comfort)",
+        "fueleco": "1.3 L/100km"
+      },
+      "Tiggo 8 Pro": {
+        "eligibility": "2011 (UberXL, UberX) / 2019 (Comfort)",
+        "fueleco": "8.1–8.7 L/100km"
+      },
+      "Tiggo 8 Pro Max": {
+        "eligibility": "2011 (UberXL, UberX) / 2019 (Comfort)",
+        "fueleco": "8.1–8.7 L/100km"
+      },
+      "Tiggo 9": {
+        "eligibility": "2011 (UberXL, UberX) / 2019 (Comfort)",
+        "fueleco": "1.4 L/100km"
+      },
+      "C5": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": "6.9 L/100km"
+      },
+      "E5": {
+        "eligibility": "2011 (UberX, Electric)",
+        "fueleco": "0.0 L/100km"
+      },
+      "J11": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "Omoda 5": {
+        "eligibility": "2011 (UberX, Electric)",
+        "fueleco": null
+      },
+      "Tiggo 4": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": "7.4 L/100km"
+      },
+      "Tiggo 4 Pro": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": "7.4 L/100km"
+      }
+    },
+    "Chrysler": {
+      "300": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": null
+      }
+    },
+    "Citroen": {
+      "C4 Grand Picasso": {
+        "eligibility": "2011 (UberXL, UberX) / 2019 (Comfort)",
+        "fueleco": "6.1 L/100km"
+      },
+      "C4 Picasso": {
+        "eligibility": "2011 (UberXL, UberX) / 2019 (Comfort)",
+        "fueleco": "6.1 L/100km"
+      },
+      "C5": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": "1.5–6.0 L/100km"
+      },
+      "C5 X": {
+        "eligibility": "2019 (Comfort)",
+        "fueleco": "1.5–6.0 L/100km"
+      },
+      "C3": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": "5.2 L/100km"
+      },
+      "C3 Picasso": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": "5.2 L/100km"
+      },
+      "C4": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": "6.1 L/100km"
+      },
+      "C4 Cactus": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": "6.1 L/100km"
+      },
+      "C5 Aircross": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": "5.7 L/100km"
+      },
+      "DS4": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "DS5": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      }
+    },
+    "Cupra": {
+      "Terramar": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": "0.5–8.2 L/100km"
+      },
+      "Ateca": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": "7.8 L/100km"
+      },
+      "Born": {
+        "eligibility": "2011 (UberX, Electric)",
+        "fueleco": null
+      },
+      "Formentor": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": "1.7–8.5 L/100km"
+      },
+      "Leon": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": "0.4–8.1 L/100km"
+      }
+    },
+    "DENZA": {
+      "D9": {
+        "eligibility": "2011 (Uber Max, UberXL, UberX, Electric) / 2019 (Comfort, Comfort Electric, Black Van)",
+        "fueleco": "0.0 L/100km"
+      },
+      "B5": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": "1.9 L/100km"
+      }
+    },
+    "Deepal": {
+      "E07": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort, Comfort Electric)",
+        "fueleco": "0.0 L/100km"
+      },
+      "S07": {
+        "eligibility": "2011 (UberX, Electric) / 2019 (Comfort, Comfort Electric)",
+        "fueleco": "0.0 L/100km"
+      }
+    },
+    "Dodge": {
+      "Journey": {
+        "eligibility": "2011 (UberXL, UberX)",
+        "fueleco": null
+      }
+    },
+    "Fiat": {
+      "Freemont": {
+        "eligibility": "2011 (UberXL, UberX)",
+        "fueleco": null
+      },
+      "500X": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": "4.8–6.0 L/100km"
+      },
+      "Panda": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "Punto": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      }
+    },
+    "Ford": {
+      "Tourneo": {
+        "eligibility": "2011 (Uber Max, UberXL, UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "Mondeo Hybrid": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": "5.1–8.5 L/100km"
+      },
+      "Endura": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": "6.7 L/100km"
+      },
+      "Escape": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": "1.5–8.6 L/100km"
+      },
+      "Everest": {
+        "eligibility": "2011 (UberXL, UberX) / 2019 (Comfort)",
+        "fueleco": "7.1–9.5 L/100km"
+      },
+      "Mondeo": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": "5.1–8.5 L/100km"
+      },
+      "Mustang Mach-E": {
+        "eligibility": "2011 (UberX, Electric) / 2019 (Comfort, Comfort Electric)",
+        "fueleco": "8.5–13.9 L/100km"
+      },
+      "Territory": {
+        "eligibility": "2011 (UberXL, UberX)",
+        "fueleco": null
+      },
+      "EcoSport": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": "5.7–6.9 L/100km"
+      },
+      "Falcon": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "Fiesta": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": "4.9–6.3 L/100km"
+      },
+      "Focus": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": "5.7–8.8 L/100km"
+      },
+      "Kuga": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "Puma": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": "5.3 L/100km"
+      },
+      "Ranger": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": "2.9–11.5 L/100km"
+      }
+    },
+    "Foton": {
+      "Sauvana": {
+        "eligibility": "2011 (UberXL, UberX)",
+        "fueleco": null
+      }
+    },
+    "GAC": {
+      "AION V": {
+        "eligibility": "2011 (UberX, Electric) / 2019 (Comfort, Comfort Electric)",
+        "fueleco": null
+      }
+    },
+    "GWM": {
+      "Haval H6": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": "1.0–5.4 L/100km"
+      },
+      "Haval Jolion": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      }
+    },
+    "Geely": {
+      "EX5": {
+        "eligibility": "2011 (UberX, Electric) / 2019 (Comfort, Comfort Electric)",
+        "fueleco": "0.0 L/100km"
+      },
+      "Starray EM-i": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": "2.4 L/100km"
+      }
+    },
+    "Genesis": {
+      "G80": {
+        "eligibility": "2011 (UberX, Electric) / 2019 (Black Intercity, Comfort, Comfort Electric, Black)",
+        "fueleco": "0.0–10.8 L/100km"
+      },
+      "GV70": {
+        "eligibility": "2011 (UberX, Electric) / 2019 (Black Intercity, Comfort, Comfort Electric, Black)",
+        "fueleco": "0.0–11.3 L/100km"
+      },
+      "GV80": {
+        "eligibility": "2011 (UberXL, UberX) / 2019 (Black Intercity, Comfort, Black)",
+        "fueleco": "11.7 L/100km"
+      },
+      "G70": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": "8.7–10.6 L/100km"
+      },
+      "GV60": {
+        "eligibility": "2011 (UberX, Electric) / 2019 (Comfort, Comfort Electric)",
+        "fueleco": "0.0 L/100km"
+      }
+    },
+    "Great Wall": {
+      "Haval H6": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "Haval H7": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "Tank 300": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "Tank 500": {
+        "eligibility": "2011 (UberXL, UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "Haval H9": {
+        "eligibility": "2011 (UberXL, UberX)",
+        "fueleco": null
+      },
+      "Cannon": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "Cannon Alpha": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "Haval H2": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "Ora": {
+        "eligibility": "2011 (UberX, Electric)",
+        "fueleco": null
+      },
+      "X240": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      }
+    },
+    "Haval": {
+      "H6": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": "5.2–8.3 L/100km"
+      },
+      "H7": {
+        "eligibility": "2019 (Comfort)",
+        "fueleco": "5.7 L/100km"
+      },
+      "H9": {
+        "eligibility": "2011 (UberXL, UberX) / 2019 (Comfort)",
+        "fueleco": "10.9–12.1 L/100km"
+      },
+      "Jolion": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": "5.0–8.1 L/100km"
+      },
+      "New Haval H6": {
+        "eligibility": "2019 (Comfort)",
+        "fueleco": "5.2–8.3 L/100km"
+      },
+      "H2": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": "8.2–9.0 L/100km"
+      }
+    },
+    "Holden": {
+      "Acadia": {
+        "eligibility": "2011 (UberXL, UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "Calais": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "Captiva": {
+        "eligibility": "2011 (UberXL, UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "Clubsport": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "Commodore": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "Equinox": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "Grange": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "Trailblazer": {
+        "eligibility": "2011 (UberXL, UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "Colorado 7": {
+        "eligibility": "2011 (UberXL, UberX)",
+        "fueleco": null
+      },
+      "Zafira": {
+        "eligibility": "2011 (UberXL, UberX)",
+        "fueleco": null
+      },
+      "Astra": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "Barina": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "Berlina": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "Caprice": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "Colorado": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "Cruze": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "Epica": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "Insignia": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "Malibu": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "Spark": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "SV6": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "Trax": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "Volt": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      }
+    },
+    "Honda": {
+      "Odyssey": {
+        "eligibility": "2011 (Uber Max, UberXL, UberX) / 2019 (Comfort)",
+        "fueleco": "7.8–8.0 L/100km"
+      },
+      "Accord": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": "4.3–6.5 L/100km"
+      },
+      "CR-V": {
+        "eligibility": "2011 (UberXL, UberX) / 2019 (Comfort)",
+        "fueleco": "5.5–7.7 L/100km"
+      },
+      "Accord Euro": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": "4.3–6.5 L/100km"
+      },
+      "City": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": "5.8–5.9 L/100km"
+      },
+      "Civic": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": "4.2–8.8 L/100km"
+      },
+      "Fit": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "Fit Shuttle": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "Grace": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "HR-V": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": "4.3–6.9 L/100km"
+      },
+      "Insight": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "Jazz": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": "5.8–6.2 L/100km"
+      },
+      "Legend": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "Shuttle": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "Vezel": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      }
+    },
+    "Hyundai": {
+      "iMax": {
+        "eligibility": "2011 (Uber Max, UberXL, UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "Staria": {
+        "eligibility": "2011 (Uber Max, UberXL, UberX) / 2019 (Comfort)",
+        "fueleco": "6.5–10.5 L/100km"
+      },
+      "Elantra": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "Elexio": {
+        "eligibility": "2011 (UberX, Electric) / 2019 (Comfort, Comfort Electric)",
+        "fueleco": "0.0 L/100km"
+      },
+      "Genesis": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "i40": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "IONIQ 5": {
+        "eligibility": "2011 (UberX, Electric) / 2019 (Comfort, Comfort Electric)",
+        "fueleco": "0.0 L/100km"
+      },
+      "IONIQ 6": {
+        "eligibility": "2011 (UberX, Electric) / 2019 (Comfort, Comfort Electric)",
+        "fueleco": "0.0 L/100km"
+      },
+      "Palisade": {
+        "eligibility": "2011 (UberXL, UberX) / 2019 (Comfort)",
+        "fueleco": "6.8 L/100km"
+      },
+      "Santa Fe": {
+        "eligibility": "2011 (UberXL, UberX) / 2019 (Comfort)",
+        "fueleco": "5.6–9.1 L/100km"
+      },
+      "Santa Fe Hybrid": {
+        "eligibility": "2019 (Comfort)",
+        "fueleco": "5.6–9.1 L/100km"
+      },
+      "Santa Fe XL": {
+        "eligibility": "2019 (Comfort)",
+        "fueleco": "5.6–9.1 L/100km"
+      },
+      "Sonata": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": "8.1 L/100km"
+      },
+      "Tucson": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": "4.9–8.1 L/100km"
+      },
+      "Tucson TL": {
+        "eligibility": "2019 (Comfort)",
+        "fueleco": "4.9–8.1 L/100km"
+      },
+      "Accent": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "i20": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": "6.9 L/100km"
+      },
+      "i30": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": "3.9–7.5 L/100km"
+      },
+      "i30 Wagon": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": "3.9–7.5 L/100km"
+      },
+      "i45": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "iLoad": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "Ioniq": {
+        "eligibility": "2011 (UberX, Electric)",
+        "fueleco": "0.0 L/100km"
+      },
+      "IONIQ Electric": {
+        "eligibility": "2011 (UberX, Electric)",
+        "fueleco": null
+      },
+      "ix35": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "Kona": {
+        "eligibility": "2011 (UberX, Electric)",
+        "fueleco": "3.9–7.6 L/100km"
+      },
+      "Kona Electric": {
+        "eligibility": "2011 (UberX, Electric)",
+        "fueleco": "3.9–7.6 L/100km"
+      },
+      "Kona Hybrid": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": "3.9–7.6 L/100km"
+      },
+      "Langdong": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "Veloster": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "Venue": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": "7.0–7.2 L/100km"
+      }
+    },
+    "IM": {
+      "IM6": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      }
+    },
+    "Infiniti": {
+      "QX50": {
+        "eligibility": "2011 (UberX) / 2019 (Black Intercity, Comfort, Black)",
+        "fueleco": null
+      },
+      "QX70": {
+        "eligibility": "2011 (UberX) / 2019 (Black Intercity, Comfort, Black)",
+        "fueleco": null
+      },
+      "QX80": {
+        "eligibility": "2011 (UberXL, UberX) / 2019 (Black Intercity, Comfort, Black)",
+        "fueleco": null
+      },
+      "Q50": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "Q70": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "QX30": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "FX": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "Q30": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      }
+    },
+    "Isuzu": {
+      "MU-X": {
+        "eligibility": "2011 (UberXL, UberX) / 2019 (Comfort)",
+        "fueleco": "7.9–8.1 L/100km"
+      },
+      "D-Max": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": "7.2–8.1 L/100km"
+      }
+    },
+    "JAC": {
+      "T9": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      }
+    },
+    "JAECOO": {
+      "J7": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": "7.0–7.8 L/100km"
+      },
+      "J5": {
+        "eligibility": "2011 (UberX, Electric)",
+        "fueleco": "0.0 L/100km"
+      }
+    },
+    "Jaguar": {
+      "F-PACE": {
+        "eligibility": "2011 (UberX) / 2019 (Black Intercity, Comfort, Black)",
+        "fueleco": "11.7 L/100km"
+      },
+      "I-PACE": {
+        "eligibility": "2011 (UberX, Electric) / 2019 (Black Intercity, Comfort, Comfort Electric, Black)",
+        "fueleco": "0.0 L/100km"
+      },
+      "XF": {
+        "eligibility": "2011 (UberX) / 2019 (Black Intercity, Comfort, Black)",
+        "fueleco": "7.4 L/100km"
+      },
+      "XJ": {
+        "eligibility": "2011 (UberX) / 2019 (Black Intercity, Comfort, Black)",
+        "fueleco": null
+      },
+      "E-PACE": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": "8.0 L/100km"
+      },
+      "XE": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": "6.9–7.4 L/100km"
+      },
+      "XJR": {
+        "eligibility": "2019 (Comfort)",
+        "fueleco": null
+      }
+    },
+    "Jeep": {
+      "Cherokee": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": "3.2–9.9 L/100km"
+      },
+      "Grand Cherokee": {
+        "eligibility": "2011 (UberXL, UberX) / 2019 (Comfort)",
+        "fueleco": "3.2–9.9 L/100km"
+      },
+      "Renegade": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "Compass": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": "2.1 L/100km"
+      },
+      "Patriot": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      }
+    },
+    "Kia": {
+      "Carnival": {
+        "eligibility": "2011 (Uber Max, UberXL, UberX) / 2019 (Comfort)",
+        "fueleco": "5.8–10.8 L/100km"
+      },
+      "Grand Carnival": {
+        "eligibility": "2011 (Uber Max, UberXL, UberX)",
+        "fueleco": "5.8–10.8 L/100km"
+      },
+      "EV4": {
+        "eligibility": "2011 (UberX, Electric) / 2019 (Comfort, Comfort Electric)",
+        "fueleco": "0.0 L/100km"
+      },
+      "EV5": {
+        "eligibility": "2011 (UberX, Electric) / 2019 (Comfort, Comfort Electric)",
+        "fueleco": "0.0 L/100km"
+      },
+      "EV6": {
+        "eligibility": "2011 (UberX, Electric) / 2019 (Comfort, Comfort Electric)",
+        "fueleco": "0.0 L/100km"
+      },
+      "EV9": {
+        "eligibility": "2011 (UberXL, UberX, Electric) / 2019 (Comfort, Comfort Electric)",
+        "fueleco": "0.0 L/100km"
+      },
+      "K4": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "Optima": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "Rondo": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "Sorento": {
+        "eligibility": "2011 (UberXL, UberX) / 2019 (Comfort)",
+        "fueleco": "1.6–10.0 L/100km"
+      },
+      "Sportage": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": "4.9–8.1 L/100km"
+      },
+      "Sportage Hybrid": {
+        "eligibility": "2019 (Comfort)",
+        "fueleco": "4.9–8.1 L/100km"
+      },
+      "Sportage R": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": "4.9–8.1 L/100km"
+      },
+      "Stinger": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": "8.8–10.2 L/100km"
+      },
+      "Cerato": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": "6.8–7.4 L/100km"
+      },
+      "EV3": {
+        "eligibility": "2011 (UberX, Electric)",
+        "fueleco": "0.0 L/100km"
+      },
+      "Niro": {
+        "eligibility": "2011 (UberX, Electric)",
+        "fueleco": "0.0–4.4 L/100km"
+      },
+      "Niro EV": {
+        "eligibility": "2011 (UberX, Electric)",
+        "fueleco": "0.0–4.4 L/100km"
+      },
+      "Niro Plus": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": "0.0–4.3 L/100km"
+      },
+      "Picanto": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "Rio": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": "5.3–6.0 L/100km"
+      },
+      "Seltos": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": "6.9–7.6 L/100km"
+      },
+      "Soul": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "Stonic": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": "5.0–6.7 L/100km"
+      }
+    },
+    "LDV": {
+      "G10": {
+        "eligibility": "2011 (Uber Max, UberXL, UberX) / 2019 (Comfort)",
+        "fueleco": "8.7–11.7 L/100km"
+      },
+      "Mifa": {
+        "eligibility": "2011 (Uber Max, UberXL, UberX, Electric) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "MIFA 9": {
+        "eligibility": "2011 (Uber Max, UberXL, UberX, Electric) / 2019 (Comfort, Comfort Electric)",
+        "fueleco": null
+      },
+      "D90": {
+        "eligibility": "2011 (UberXL, UberX) / 2019 (Comfort)",
+        "fueleco": "9.1–10.9 L/100km"
+      },
+      "eT60": {
+        "eligibility": "2011 (UberX, Electric)",
+        "fueleco": "0.0 L/100km"
+      },
+      "T60": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": "8.5 L/100km"
+      }
+    },
+    "Lamborghini": {
+      "Urus": {
+        "eligibility": "2011 (UberX) / 2019 (Black Intercity, Comfort, Black)",
+        "fueleco": "12.7 L/100km"
+      }
+    },
+    "Land Rover": {
+      "Defender": {
+        "eligibility": "2011 (UberXL, UberX) / 2019 (Black Intercity, Comfort, Black)",
+        "fueleco": "3.1–13.1 L/100km"
+      },
+      "Discovery": {
+        "eligibility": "2011 (UberXL, UberX) / 2019 (Black Intercity, Comfort, Black)",
+        "fueleco": "7.5–9.2 L/100km"
+      },
+      "Range Rover": {
+        "eligibility": "2011 (UberXL, UberX) / 2019 (Black Intercity, Comfort, Black)",
+        "fueleco": "1.6–11.8 L/100km"
+      },
+      "Range Rover Sport": {
+        "eligibility": "2011 (UberX) / 2019 (Black Intercity, Comfort, Black)",
+        "fueleco": "1.6–12.0 L/100km"
+      },
+      "Range Rover Velar": {
+        "eligibility": "2011 (UberX) / 2019 (Black Intercity, Comfort, Black)",
+        "fueleco": "2.2–9.1 L/100km"
+      },
+      "Range Rover Vogue": {
+        "eligibility": "2011 (UberX) / 2019 (Black Intercity, Comfort, Black)",
+        "fueleco": "1.6–11.8 L/100km; 20.2–25.6 kWh/100km"
+      },
+      "Discovery Sport": {
+        "eligibility": "2011 (UberXL, UberX) / 2019 (Comfort)",
+        "fueleco": "2.1–8.4 L/100km"
+      },
+      "Range Rover Evoque": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": "2.1–8.3 L/100km"
+      },
+      "Freelander": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      }
+    },
+    "Leapmotor": {
+      "B10": {
+        "eligibility": "2011 (UberX, Electric) / 2019 (Comfort, Comfort Electric)",
+        "fueleco": "0.0–0.9 L/100km"
+      },
+      "c10": {
+        "eligibility": "2011 (UberX, Electric) / 2019 (Comfort, Comfort Electric)",
+        "fueleco": "0.0–0.9 L/100km"
+      }
+    },
+    "Lexus": {
+      "ES": {
+        "eligibility": "2011 (UberX) / 2019 (Black Intercity, Comfort, Black)",
+        "fueleco": "0.0 L/100km"
+      },
+      "GS": {
+        "eligibility": "2011 (UberX) / 2019 (Black Intercity, Comfort, Black)",
+        "fueleco": null
+      },
+      "LS": {
+        "eligibility": "2011 (UberX) / 2019 (Black Intercity, Comfort, Black)",
+        "fueleco": "10.0 L/100km"
+      },
+      "LX": {
+        "eligibility": "2011 (UberXL, UberX) / 2019 (Black Intercity, Comfort, Black)",
+        "fueleco": "12.1 L/100km"
+      },
+      "NX": {
+        "eligibility": "2011 (UberX) / 2019 (Black Intercity, Comfort, Black)",
+        "fueleco": "1.3–8.4 L/100km"
+      },
+      "RX": {
+        "eligibility": "2011 (UberXL, UberX) / 2019 (Black Intercity, Comfort, Black)",
+        "fueleco": "9.6 L/100km"
+      },
+      "RX 350": {
+        "eligibility": "2011 (UberXL, UberX) / 2019 (Black Intercity, Comfort, Black)",
+        "fueleco": "9.6 L/100km"
+      },
+      "RX L": {
+        "eligibility": "2019 (Black Intercity, Comfort, Black)",
+        "fueleco": null
+      },
+      "RZ 450e": {
+        "eligibility": "2011 (UberX, Electric) / 2019 (Black Intercity, Comfort, Comfort Electric, Black)",
+        "fueleco": "0.0 L/100km"
+      },
+      "HS": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "IS": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "UX": {
+        "eligibility": "2011 (UberX, Electric) / 2019 (Comfort, Comfort Electric)",
+        "fueleco": "5.8 L/100km"
+      },
+      "LM": {
+        "eligibility": "2011 (UberX) / 2019 (Black Van)",
+        "fueleco": "6.6 L/100km"
+      },
+      "CT": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "CT200h": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "LBX": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": "3.8 L/100km"
+      },
+      "RZ": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": "0.0 L/100km"
+      }
+    },
+    "MG": {
+      "GS": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": "7.3–9.6 L/100km"
+      },
+      "HS": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": "1.7–9.5 L/100km"
+      },
+      "HS PHEV": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": "1.7–9.5 L/100km"
+      },
+      "IM5": {
+        "eligibility": "2011 (UberX, Electric) / 2019 (Comfort, Comfort Electric)",
+        "fueleco": "0.0 L/100km"
+      },
+      "IM6": {
+        "eligibility": "2011 (UberX, Electric) / 2019 (Comfort, Comfort Electric)",
+        "fueleco": "0.0 L/100km"
+      },
+      "MG 7": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": "8.0 L/100km"
+      },
+      "MGS5 EV": {
+        "eligibility": "2011 (UberX, Electric) / 2019 (Comfort)",
+        "fueleco": "0.0 L/100km"
+      },
+      "QS": {
+        "eligibility": "2011 (UberXL, UberX) / 2019 (Comfort)",
+        "fueleco": "8.4–8.8 L/100km"
+      },
+      "4 EV": {
+        "eligibility": "2011 (UberX, Electric)",
+        "fueleco": "0.0 L/100km"
+      },
+      "MG 3": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": "4.3–6.7 L/100km"
+      },
+      "MG 6": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": "7.8 L/100km"
+      },
+      "MG 6 Plus": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": "7.8 L/100km"
+      },
+      "MG4": {
+        "eligibility": "2011 (UberX, Electric)",
+        "fueleco": "0.0 L/100km"
+      },
+      "ZS": {
+        "eligibility": "2011 (UberX, Electric)",
+        "fueleco": "4.7–7.1 L/100km"
+      },
+      "ZS EV": {
+        "eligibility": "2011 (UberX, Electric)",
+        "fueleco": "0.0 L/100km"
+      },
+      "ZST": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": "7.1 L/100km"
+      }
+    },
+    "Mahindra": {
+      "XUV500": {
+        "eligibility": "2011 (UberXL, UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "XUV700": {
+        "eligibility": "2011 (UberXL, UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "XUV 3X0": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      }
+    },
+    "Maserati": {
+      "Ghibli": {
+        "eligibility": "2011 (UberX) / 2019 (Black Intercity, Comfort, Black)",
+        "fueleco": null
+      },
+      "Grecale": {
+        "eligibility": "2011 (UberX) / 2019 (Black Intercity, Comfort, Black)",
+        "fueleco": null
+      },
+      "Levante": {
+        "eligibility": "2011 (UberX) / 2019 (Black Intercity, Comfort, Black)",
+        "fueleco": null
+      },
+      "Quattroporte": {
+        "eligibility": "2011 (UberX) / 2019 (Black Intercity, Comfort, Black)",
+        "fueleco": null
+      }
+    },
+    "Mazda": {
+      "CX-5": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": "6.0–8.2 L/100km"
+      },
+      "CX-60": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": "2.1–7.5 L/100km"
+      },
+      "CX-8": {
+        "eligibility": "2011 (UberXL, UberX) / 2019 (Comfort)",
+        "fueleco": "5.7–8.1 L/100km"
+      },
+      "CX-80": {
+        "eligibility": "2011 (UberXL, UberX) / 2019 (Comfort)",
+        "fueleco": "2.7–8.4 L/100km"
+      },
+      "CX-9": {
+        "eligibility": "2011 (UberXL, UberX) / 2019 (Comfort)",
+        "fueleco": "8.4–8.8 L/100km"
+      },
+      "CX-90": {
+        "eligibility": "2011 (UberXL, UberX) / 2019 (Comfort)",
+        "fueleco": "5.4–8.2 L/100km"
+      },
+      "MAZDA6": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": "5.3–7.6 L/100km"
+      },
+      "CX80": {
+        "eligibility": "2011 (UberXL, UberX)",
+        "fueleco": "2.7–8.4 L/100km"
+      },
+      "Axela": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "BT-50": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": "6.3–8.0 L/100km"
+      },
+      "CX-3": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": "4.8–6.7 L/100km"
+      },
+      "CX-30": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": "5.7–6.8 L/100km"
+      },
+      "CX-7": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": "5.4–8.1 L/100km"
+      },
+      "MAZDA2": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": "4.9–5.5 L/100km"
+      },
+      "MAZDA3": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": "5.3–6.6 L/100km"
+      },
+      "MX-30": {
+        "eligibility": "2011 (UberX, Electric)",
+        "fueleco": "0.0–6.4 L/100km"
+      },
+      "SP25": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": "4.9–5.5 L/100km"
+      }
+    },
+    "Mercedes-Benz": {
+      "CLS-Class": {
+        "eligibility": "2011 (UberX) / 2019 (Black Intercity, Comfort, Black)",
+        "fueleco": "8.7–9.2 L/100km"
+      },
+      "E 200": {
+        "eligibility": "2019 (Black Intercity, Comfort, Black)",
+        "fueleco": null
+      },
+      "E 220": {
+        "eligibility": "2011 (UberX) / 2019 (Black Intercity, Comfort, Black)",
+        "fueleco": null
+      },
+      "E 300": {
+        "eligibility": "2019 (Black Intercity, Comfort, Black)",
+        "fueleco": null
+      },
+      "E-Class": {
+        "eligibility": "2011 (UberX) / 2019 (Black Intercity, Comfort, Black)",
+        "fueleco": "1.7–12.3 L/100km"
+      },
+      "E350e": {
+        "eligibility": "2019 (Black Intercity, Comfort, Black)",
+        "fueleco": null
+      },
+      "EQB": {
+        "eligibility": "2011 (UberXL, UberX, Electric) / 2019 (Black Intercity, Comfort, Comfort Electric, Black)",
+        "fueleco": "0.0 L/100km"
+      },
+      "EQC": {
+        "eligibility": "2011 (UberX, Electric) / 2019 (Black Intercity, Comfort, Comfort Electric, Black)",
+        "fueleco": "0.0 L/100km"
+      },
+      "EQE": {
+        "eligibility": "2011 (UberX, Electric) / 2019 (Black Intercity, Comfort, Comfort Electric, Black)",
+        "fueleco": "0.0 L/100km"
+      },
+      "EQE SUV": {
+        "eligibility": "2011 (UberX, Electric) / 2019 (Black Intercity, Comfort, Comfort Electric, Black)",
+        "fueleco": "0.0 L/100km"
+      },
+      "EQS": {
+        "eligibility": "2011 (UberXL, UberX, Electric) / 2019 (Black Intercity, Comfort, Comfort Electric, Black)",
+        "fueleco": "0.0 L/100km"
+      },
+      "G-Class": {
+        "eligibility": "2011 (UberX) / 2019 (Black Intercity, Comfort, Black)",
+        "fueleco": "0.0–15.3 L/100km"
+      },
+      "GL-Class": {
+        "eligibility": "2011 (UberXL, UberX) / 2019 (Black Intercity, Comfort, Black)",
+        "fueleco": "0.0–9.3 L/100km"
+      },
+      "GLC-Class": {
+        "eligibility": "2011 (UberX) / 2019 (Black Intercity, Comfort, Black)",
+        "fueleco": "2.4–12.2 L/100km"
+      },
+      "GLE-Class": {
+        "eligibility": "2011 (UberXL, UberX) / 2019 (Black Intercity, Comfort, Black)",
+        "fueleco": "6.6–12.6 L/100km"
+      },
+      "GLS-Class": {
+        "eligibility": "2011 (UberXL, UberX) / 2019 (Black Intercity, Comfort, Black)",
+        "fueleco": "7.6–13.0 L/100km"
+      },
+      "S-Class": {
+        "eligibility": "2011 (UberX) / 2019 (Black Intercity, Comfort, Black)",
+        "fueleco": "8.2–13.6 L/100km"
+      },
+      "EQV": {
+        "eligibility": "2011 (Uber Max, UberXL, UberX, Electric) / 2019 (Comfort, Comfort Electric, Black Van)",
+        "fueleco": "0.0 L/100km"
+      },
+      "eVito": {
+        "eligibility": "2011 (Uber Max, UberXL, UberX, Electric) / 2019 (Comfort, Comfort Electric)",
+        "fueleco": "0.0 L/100km"
+      },
+      "eVito Tourer": {
+        "eligibility": "2011 (Uber Max, UberXL, UberX, Electric) / 2019 (Comfort, Comfort Electric)",
+        "fueleco": "0.0 L/100km"
+      },
+      "V-Class": {
+        "eligibility": "2011 (Uber Max, UberXL, UberX, Electric) / 2019 (Comfort, Comfort Electric, Black Van)",
+        "fueleco": "6.3–7.2 L/100km"
+      },
+      "Valente": {
+        "eligibility": "2011 (Uber Max, UberXL, UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "Viano": {
+        "eligibility": "2011 (Uber Max, UberXL, UberX)",
+        "fueleco": null
+      },
+      "Vito": {
+        "eligibility": "2011 (Uber Max, UberXL, UberX, Electric) / 2019 (Comfort, Comfort Electric)",
+        "fueleco": "6.1–7.4 L/100km"
+      },
+      "Vito Tourer": {
+        "eligibility": "2011 (Uber Max, UberXL, UberX) / 2019 (Comfort)",
+        "fueleco": "6.1–7.4 L/100km"
+      },
+      "C 200": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "C 250": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "C 300": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "C-Class": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": "1.5–10.7 L/100km"
+      },
+      "CLA-Class": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": "5.7–8.9 L/100km"
+      },
+      "EQA": {
+        "eligibility": "2011 (UberX, Electric) / 2019 (Comfort, Comfort Electric)",
+        "fueleco": "0.0 L/100km"
+      },
+      "EQS SUV": {
+        "eligibility": "2011 (UberXL, UberX, Electric) / 2019 (Comfort, Comfort Electric)",
+        "fueleco": "0.0 L/100km"
+      },
+      "GLA-Class": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": "6.2–9.6 L/100km"
+      },
+      "GLB-Class": {
+        "eligibility": "2011 (UberXL, UberX) / 2019 (Comfort)",
+        "fueleco": "6.5–8.3 L/100km"
+      },
+      "R-Class": {
+        "eligibility": "2011 (UberXL, UberX)",
+        "fueleco": "0.0–9.3 L/100km"
+      },
+      "A-Class": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": "1.6–8.9 L/100km"
+      },
+      "B-Class": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": "5.7 L/100km"
+      },
+      "B200": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "M-Class": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": "0.0–9.3 L/100km"
+      },
+      "ML Class": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": "0.0–9.3 L/100km"
+      },
+      "Sprinter": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": "10.8 L/100km"
+      },
+      "X-Class": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": "0.0–9.3 L/100km"
+      }
+    },
+    "Mini": {
+      "Clubman": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "Cooper": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": "0.0–6.3 L/100km"
+      },
+      "Countryman": {
+        "eligibility": "2011 (UberX, Electric)",
+        "fueleco": "0.0–7.7 L/100km"
+      }
+    },
+    "Mitsubishi": {
+      "Eclipse": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": "1.9–7.7 L/100km"
+      },
+      "Eclipse Cross": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": "1.9–7.7 L/100km"
+      },
+      "Lancer": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "Outlander": {
+        "eligibility": "2011 (UberXL, UberX) / 2019 (Comfort)",
+        "fueleco": "7.5–8.1 L/100km"
+      },
+      "Outlander PHEV": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": "1.2 L/100km"
+      },
+      "Outlander Sport": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": "7.5–8.1 L/100km"
+      },
+      "Pajero": {
+        "eligibility": "2011 (UberXL, UberX) / 2019 (Comfort)",
+        "fueleco": "8.0 L/100km"
+      },
+      "Pajero Sport": {
+        "eligibility": "2011 (UberXL, UberX) / 2019 (Comfort)",
+        "fueleco": "8.0 L/100km"
+      },
+      "Challenger": {
+        "eligibility": "2011 (UberXL, UberX)",
+        "fueleco": null
+      },
+      "ASX": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": "6.4 L/100km"
+      },
+      "Colt": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "i-Miev": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "Mirage": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "Triton": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": "7.4–8.6 L/100km"
+      }
+    },
+    "Nissan": {
+      "Elgrand": {
+        "eligibility": "2011 (Uber Max, UberXL, UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "Serena": {
+        "eligibility": "2011 (Uber Max, UberXL, UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "Altima": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "Ariya": {
+        "eligibility": "2011 (UberX, Electric) / 2019 (Comfort, Comfort Electric)",
+        "fueleco": "0.0 L/100km"
+      },
+      "Pathfinder": {
+        "eligibility": "2011 (UberXL, UberX) / 2019 (Comfort)",
+        "fueleco": "10.0–10.5 L/100km"
+      },
+      "X-Trail": {
+        "eligibility": "2011 (UberXL, UberX) / 2019 (Comfort)",
+        "fueleco": "6.1–7.8 L/100km"
+      },
+      "Almera": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "Dualis": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "Juke": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": "5.8 L/100km"
+      },
+      "LEAF": {
+        "eligibility": "2011 (UberX, Electric)",
+        "fueleco": "0.0 L/100km"
+      },
+      "Maxima": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "Micra": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "Murano": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "Navara": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": "7.2–8.1 L/100km"
+      },
+      "Note": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "Pulsar": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "Qashqai": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": "4.8–6.1 L/100km"
+      },
+      "Qashqai+2": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": "4.8–6.1 L/100km"
+      },
+      "Tiida": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      }
+    },
+    "Omoda": {
+      "9 Super Hybrid": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "C5": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      }
+    },
+    "Opel": {
+      "Astra": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "Corsa": {
+        "eligibility": "2011 (UberX, Electric)",
+        "fueleco": null
+      },
+      "Insignia": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      }
+    },
+    "Peugeot": {
+      "207": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "208": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "308": {
+        "eligibility": "2011 (UberXL, UberX)",
+        "fueleco": "1.4–5.3 L/100km"
+      },
+      "407": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "508": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": "1.5–5.5 L/100km"
+      },
+      "2008": {
+        "eligibility": "2011 (UberX, Electric)",
+        "fueleco": "0.0–6.5 L/100km"
+      },
+      "3008": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": "1.6–7.0 L/100km"
+      },
+      "4007": {
+        "eligibility": "2011 (UberXL, UberX)",
+        "fueleco": null
+      },
+      "4008": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "5008": {
+        "eligibility": "2011 (UberXL, UberX) / 2019 (Comfort)",
+        "fueleco": "5.6 L/100km"
+      },
+      "E-2008": {
+        "eligibility": "2011 (UberX, Electric) / 2019 (Comfort)",
+        "fueleco": "0.0–6.5 L/100km"
+      }
+    },
+    "Polestar": {
+      "2": {
+        "eligibility": "2011 (UberX, Electric) / 2019 (Comfort, Comfort Electric)",
+        "fueleco": "0.0 L/100km"
+      },
+      "3": {
+        "eligibility": "2011 (UberX, Electric) / 2019 (Comfort, Comfort Electric)",
+        "fueleco": "0.0 L/100km"
+      },
+      "4": {
+        "eligibility": "2011 (UberX, Electric) / 2019 (Comfort, Comfort Electric)",
+        "fueleco": "0.0 L/100km"
+      }
+    },
+    "Porsche": {
+      "Cayenne": {
+        "eligibility": "2011 (UberX) / 2019 (Black Intercity, Comfort, Black)",
+        "fueleco": "1.9–12.3 L/100km"
+      },
+      "Macan": {
+        "eligibility": "2011 (UberX) / 2019 (Black Intercity, Comfort, Black)",
+        "fueleco": "9.3–10.3 L/100km"
+      },
+      "Macan Turbo": {
+        "eligibility": "2011 (UberX) / 2019 (Black Intercity, Comfort, Black)",
+        "fueleco": "9.3–10.3 L/100km"
+      },
+      "Panamera": {
+        "eligibility": "2011 (UberX) / 2019 (Black Intercity, Comfort, Black)",
+        "fueleco": "1.8–11.7 L/100km"
+      },
+      "Taycan": {
+        "eligibility": "2011 (UberX, Electric) / 2019 (Black Intercity, Comfort, Comfort Electric, Black)",
+        "fueleco": "0.0 L/100km"
+      }
+    },
+    "Proton": {
+      "Exora": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": "8.3 L/100km"
+      },
+      "Preve": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": "7.2–8.0 L/100km"
+      },
+      "Suprima": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      }
+    },
+    "RAM": {
+      "1500": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      }
+    },
+    "Renault": {
+      "Arkana": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": "5.9–6.0 L/100km"
+      },
+      "Koleos": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": "5.6–8.3 L/100km"
+      },
+      "Captur": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": "6.6 L/100km"
+      },
+      "Clio": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "Laguna": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "Latitude": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "Megane": {
+        "eligibility": "2011 (UberX, Electric)",
+        "fueleco": "0.0–8.3 L/100km"
+      },
+      "Scenic": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      }
+    },
+    "Rolls-Royce": {
+      "Ghost": {
+        "eligibility": "2011 (UberX) / 2019 (Black Intercity, Comfort, Black)",
+        "fueleco": null
+      },
+      "Phantom": {
+        "eligibility": "2011 (UberX) / 2019 (Black Intercity, Comfort, Black)",
+        "fueleco": null
+      }
+    },
+    "Saab": {
+      "9-5": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      }
+    },
+    "Skoda": {
+      "Enyaq": {
+        "eligibility": "2011 (UberX, Electric) / 2019 (Comfort, Comfort Electric)",
+        "fueleco": null
+      },
+      "Kodiaq": {
+        "eligibility": "2011 (UberXL, UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "Octavia": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "Superb": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "Fabia": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "Kamiq": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "Karoq": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "Rapid": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "Rapid Spaceback": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "Roomster": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "Scala": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "Yeti": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      }
+    },
+    "Smart": {
+      "#1": {
+        "eligibility": "2011 (UberX, Electric)",
+        "fueleco": null
+      },
+      "#3": {
+        "eligibility": "2011 (UberX, Electric)",
+        "fueleco": null
+      }
+    },
+    "Ssangyong": {
+      "Korando": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "Rexton": {
+        "eligibility": "2011 (UberXL, UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "Stavic": {
+        "eligibility": "2011 (UberXL, UberX)",
+        "fueleco": null
+      },
+      "Actyon": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "Tivoli": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      }
+    },
+    "Subaru": {
+      "Crosstrek": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "Forester": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "Impreza": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "Levorg": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "Liberty": {
+        "eligibility": "2011 (UberXL, UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "Outback": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "Solterra": {
+        "eligibility": "2011 (UberX, Electric) / 2019 (Comfort, Comfort Electric)",
+        "fueleco": null
+      },
+      "WRX": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "XV": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "XV Crosstrek": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "Tribeca": {
+        "eligibility": "2011 (UberXL, UberX)",
+        "fueleco": null
+      },
+      "B9 Tribeca": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      }
+    },
+    "Suzuki": {
+      "Grand Vitara": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "Baleno": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "Ignis": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "Kizashi": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "S-Cross": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "Swift": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "SX4": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "SX4 S-Cross": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "Vitara": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      }
+    },
+    "Tesla": {
+      "Model S": {
+        "eligibility": "2011 (UberX, Electric) / 2019 (Black Intercity, Comfort, Comfort Electric, Black)",
+        "fueleco": null
+      },
+      "Model X": {
+        "eligibility": "2011 (UberXL, UberX, Electric) / 2019 (Black Intercity, Comfort, Comfort Electric, Black)",
+        "fueleco": null
+      },
+      "Model 3": {
+        "eligibility": "2011 (UberX, Electric) / 2019 (Comfort, Comfort Electric)",
+        "fueleco": null
+      },
+      "Model Y": {
+        "eligibility": "2011 (UberX, Electric) / 2019 (Comfort, Comfort Electric)",
+        "fueleco": null
+      },
+      "Model Y L": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      }
+    },
+    "Toyota": {
+      "Alphard": {
+        "eligibility": "2011 (Uber Max, UberXL, UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "Estima": {
+        "eligibility": "2011 (Uber Max, UberXL, UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "Granvia": {
+        "eligibility": "2011 (Uber Max, UberXL, UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "HiAce": {
+        "eligibility": "2011 (Uber Max, UberXL, UberX)",
+        "fueleco": null
+      },
+      "Noah": {
+        "eligibility": "2011 (Uber Max, UberXL, UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "Tarago": {
+        "eligibility": "2011 (Uber Max, UberXL, UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "Vellfire": {
+        "eligibility": "2011 (Uber Max, UberXL, UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "Aurion": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "Avensis": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "bZ4X": {
+        "eligibility": "2011 (UberX, Electric) / 2019 (Comfort, Comfort Electric)",
+        "fueleco": null
+      },
+      "Camry": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "Camry Hybrid": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "Corolla Cross": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "Corolla Cross Hybrid": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "Crown": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "Fortuner": {
+        "eligibility": "2011 (UberXL, UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "Highlander": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "Kluger": {
+        "eligibility": "2011 (UberXL, UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "Land Cruiser": {
+        "eligibility": "2011 (UberXL, UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "Prado": {
+        "eligibility": "2011 (UberXL, UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "Prius Alpha": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "Prius V": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "RAV4": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "RAV4 Hybrid": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "Sai": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "Sienta": {
+        "eligibility": "2011 (UberXL, UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "Altis": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "C-HR": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "C-HR Hybrid": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "Cami": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "Corolla": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "Corolla Altis": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "Corolla Altis Hybrid": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "Corolla Axio": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "Corolla Fielder": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "Corolla Hybrid": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "Corolla Levin": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "Corolla Sedan": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "Corolla Wagon": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "Hilux": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "Prius": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "Prius C": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "Rukus": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "Vitz": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "Yaris": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "Yaris Cross": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "Yaris Cross Hybrid": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      }
+    },
+    "Uber": {
+      "Other": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      }
+    },
+    "Volkswagen": {
+      "Caddy": {
+        "eligibility": "2011 (Uber Max, UberXL, UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "ID.Buzz": {
+        "eligibility": "2011 (Uber Max, UberXL, UberX, Electric) / 2019 (Comfort, Comfort Electric)",
+        "fueleco": null
+      },
+      "Multivan": {
+        "eligibility": "2011 (Uber Max, UberXL, UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "Arteon": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "Golf SportWagen": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "ID.4": {
+        "eligibility": "2011 (UberX, Electric) / 2019 (Comfort, Comfort Electric)",
+        "fueleco": null
+      },
+      "ID.5": {
+        "eligibility": "2011 (UberX, Electric) / 2019 (Comfort, Comfort Electric)",
+        "fueleco": null
+      },
+      "Jetta": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "Passat": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "Passat Wagon": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "Tayron": {
+        "eligibility": "2011 (UberXL, UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "Tiguan": {
+        "eligibility": "2011 (UberXL, UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "Tiguan Allspace": {
+        "eligibility": "2011 (UberXL, UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "Touareg": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "Amarok": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "CC": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "Golf": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "Polo": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "T-Cross": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "T-Roc": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      }
+    },
+    "Volvo": {
+      "EX90": {
+        "eligibility": "2011 (UberXL, UberX, Electric) / 2019 (Black Intercity, Comfort, Comfort Electric, Black)",
+        "fueleco": null
+      },
+      "S90": {
+        "eligibility": "2011 (UberX) / 2019 (Black Intercity, Comfort, Black)",
+        "fueleco": null
+      },
+      "XC60": {
+        "eligibility": "2011 (UberX) / 2019 (Black Intercity, Comfort, Black)",
+        "fueleco": null
+      },
+      "XC90": {
+        "eligibility": "2011 (UberXL, UberX) / 2019 (Black Intercity, Comfort, Black)",
+        "fueleco": null
+      },
+      "C40 Recharge": {
+        "eligibility": "2011 (UberX, Electric) / 2019 (Comfort, Comfort Electric)",
+        "fueleco": null
+      },
+      "S60": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "V60": {
+        "eligibility": "2011 (UberX) / 2019 (Comfort)",
+        "fueleco": null
+      },
+      "XC40": {
+        "eligibility": "2011 (UberX, Electric) / 2019 (Comfort, Comfort Electric)",
+        "fueleco": null
+      },
+      "EX30": {
+        "eligibility": "2011 (UberX, Electric)",
+        "fueleco": null
+      },
+      "EX40": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "S40": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "S80": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "V40": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "V70": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      },
+      "XC70": {
+        "eligibility": "2011 (UberX)",
+        "fueleco": null
+      }
+    },
+    "XPENG": {
+      "G6": {
+        "eligibility": "2011 (UberX, Electric) / 2019 (Comfort, Comfort Electric)",
+        "fueleco": null
+      }
+    },
+    "Zeekr": {
+      "009": {
+        "eligibility": "2011 (Uber Max, UberXL, UberX, Electric) / 2019 (Comfort, Comfort Electric, Black Van)",
+        "fueleco": null
+      },
+      "7x": {
+        "eligibility": "2011 (UberX, Electric) / 2019 (Comfort, Comfort Electric)",
+        "fueleco": null
+      },
+      "X": {
+        "eligibility": "2011 (UberX, Electric)",
+        "fueleco": null
+      }
+    }
+  }
+}

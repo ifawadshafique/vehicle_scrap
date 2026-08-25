@@ -1,0 +1,2852 @@
+{
+  "alfaromeo::159": {
+    "make": "Alfa Romeo",
+    "model": "159",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "alfaromeo::stelvio": {
+    "make": "Alfa Romeo",
+    "model": "Stelvio",
+    "fueleco": "7.0–10.2 L/100km",
+    "diagnostic": "matched GVG model: Stelvio"
+  },
+  "alfaromeo::giulia": {
+    "make": "Alfa Romeo",
+    "model": "Giulia",
+    "fueleco": "6.1–8.2 L/100km",
+    "diagnostic": "matched GVG model: Giulia"
+  },
+  "alfaromeo::tonale": {
+    "make": "Alfa Romeo",
+    "model": "Tonale",
+    "fueleco": "1.5–5.6 L/100km",
+    "diagnostic": "matched GVG model: Tonale"
+  },
+  "alfaromeo::giulietta": {
+    "make": "Alfa Romeo",
+    "model": "Giulietta",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "audi::a6": {
+    "make": "Audi",
+    "model": "A6",
+    "fueleco": "6.2–7.5 L/100km",
+    "diagnostic": "matched GVG model: A6"
+  },
+  "audi::a6avant": {
+    "make": "Audi",
+    "model": "A6 Avant",
+    "fueleco": "6.2–7.5 L/100km",
+    "diagnostic": "matched GVG model: A6"
+  },
+  "audi::a7": {
+    "make": "Audi",
+    "model": "A7",
+    "fueleco": "5.9–7.5 L/100km",
+    "diagnostic": "matched GVG model: A7"
+  },
+  "audi::a8": {
+    "make": "Audi",
+    "model": "A8",
+    "fueleco": "5.9–8.3 L/100km",
+    "diagnostic": "matched GVG model: A8"
+  },
+  "audi::a8l": {
+    "make": "Audi",
+    "model": "A8 L",
+    "fueleco": "6.0 L/100km",
+    "diagnostic": "matched GVG model: A8L"
+  },
+  "audi::etron": {
+    "make": "Audi",
+    "model": "e-tron",
+    "fueleco": "0.0 L/100km",
+    "diagnostic": "matched GVG model: e-tron"
+  },
+  "audi::etrongt": {
+    "make": "Audi",
+    "model": "E-Tron GT",
+    "fueleco": "0.0 L/100km",
+    "diagnostic": "matched GVG model: e-tron GT"
+  },
+  "audi::q5": {
+    "make": "Audi",
+    "model": "Q5",
+    "fueleco": "2.0–8.0 L/100km",
+    "diagnostic": "matched GVG model: Q5"
+  },
+  "audi::q6etron": {
+    "make": "Audi",
+    "model": "Q6 e-tron",
+    "fueleco": "0.0 L/100km",
+    "diagnostic": "matched GVG model: Q6 e-tron"
+  },
+  "audi::q7": {
+    "make": "Audi",
+    "model": "Q7",
+    "fueleco": "5.9–9.4 L/100km",
+    "diagnostic": "matched GVG model: Q7"
+  },
+  "audi::q8": {
+    "make": "Audi",
+    "model": "Q8",
+    "fueleco": "0.0–9.2 L/100km",
+    "diagnostic": "matched GVG model: Q8"
+  },
+  "audi::q8etron": {
+    "make": "Audi",
+    "model": "Q8 e-tron",
+    "fueleco": "0.0 L/100km",
+    "diagnostic": "matched GVG model: Q8 e-tron"
+  },
+  "audi::rs5sportback": {
+    "make": "Audi",
+    "model": "RS 5 Sportback",
+    "fueleco": "9.4 L/100km",
+    "diagnostic": "matched GVG model: RS 5 Sportback"
+  },
+  "audi::rs6": {
+    "make": "Audi",
+    "model": "RS 6",
+    "fueleco": "16.2–16.3 L/100km",
+    "diagnostic": "matched GVG model: RS6"
+  },
+  "audi::s6": {
+    "make": "Audi",
+    "model": "S6",
+    "fueleco": "8.4 L/100km",
+    "diagnostic": "matched GVG model: S6"
+  },
+  "audi::s7": {
+    "make": "Audi",
+    "model": "S7",
+    "fueleco": "8.5 L/100km",
+    "diagnostic": "matched GVG model: S7"
+  },
+  "audi::s8": {
+    "make": "Audi",
+    "model": "S8",
+    "fueleco": "10.4–11.1 L/100km",
+    "diagnostic": "matched GVG model: S8"
+  },
+  "audi::sq5": {
+    "make": "Audi",
+    "model": "SQ5",
+    "fueleco": "6.6–9.2 L/100km",
+    "diagnostic": "matched GVG model: SQ5"
+  },
+  "audi::sq7": {
+    "make": "Audi",
+    "model": "SQ7",
+    "fueleco": "7.2–8.6 L/100km",
+    "diagnostic": "matched GVG model: SQ7"
+  },
+  "audi::a4": {
+    "make": "Audi",
+    "model": "A4",
+    "fueleco": "4.5–7.1 L/100km",
+    "diagnostic": "matched GVG model: A4"
+  },
+  "audi::a4avant": {
+    "make": "Audi",
+    "model": "A4 Avant",
+    "fueleco": "5.6–7.3 L/100km",
+    "diagnostic": "matched GVG model: A4 Avant"
+  },
+  "audi::a5": {
+    "make": "Audi",
+    "model": "A5",
+    "fueleco": "2.6–7.5 L/100km",
+    "diagnostic": "matched GVG model: A5 Avant"
+  },
+  "audi::a5sportback": {
+    "make": "Audi",
+    "model": "A5 Sportback",
+    "fueleco": "4.8–7.1 L/100km",
+    "diagnostic": "matched GVG model: A5 Sportback"
+  },
+  "audi::q3": {
+    "make": "Audi",
+    "model": "Q3",
+    "fueleco": "6.9–10.1 L/100km",
+    "diagnostic": "matched GVG model: Q3"
+  },
+  "audi::q4etron": {
+    "make": "Audi",
+    "model": "Q4 e-tron",
+    "fueleco": "0.0 L/100km",
+    "diagnostic": "matched GVG model: Q4 e-tron"
+  },
+  "audi::rs3": {
+    "make": "Audi",
+    "model": "RS 3",
+    "fueleco": "8.2–8.7 L/100km",
+    "diagnostic": "matched GVG model: RS3 Sedan"
+  },
+  "audi::rs4": {
+    "make": "Audi",
+    "model": "RS 4",
+    "fueleco": "7.5–8.6 L/100km",
+    "diagnostic": "matched GVG model: S4"
+  },
+  "audi::rs5": {
+    "make": "Audi",
+    "model": "RS 5",
+    "fueleco": "8.8 L/100km",
+    "diagnostic": "matched GVG model: RS5"
+  },
+  "audi::rs7": {
+    "make": "Audi",
+    "model": "RS 7",
+    "fueleco": "16.1–16.3 L/100km",
+    "diagnostic": "matched GVG model: RS7"
+  },
+  "audi::rsq3": {
+    "make": "Audi",
+    "model": "RS Q3",
+    "fueleco": "8.4–8.9 L/100km",
+    "diagnostic": "matched GVG model: RS Q3"
+  },
+  "audi::s3": {
+    "make": "Audi",
+    "model": "S3",
+    "fueleco": "6.5–7.3 L/100km",
+    "diagnostic": "matched GVG model: S3 Sedan"
+  },
+  "audi::s4": {
+    "make": "Audi",
+    "model": "S4",
+    "fueleco": "7.5–8.6 L/100km",
+    "diagnostic": "matched GVG model: S4"
+  },
+  "audi::s5": {
+    "make": "Audi",
+    "model": "S5",
+    "fueleco": "8.8 L/100km",
+    "diagnostic": "matched GVG model: RS5"
+  },
+  "audi::s5sportback": {
+    "make": "Audi",
+    "model": "S5 Sportback",
+    "fueleco": "7.7–8.8 L/100km",
+    "diagnostic": "matched GVG model: S5 Sportback"
+  },
+  "audi::sq8": {
+    "make": "Audi",
+    "model": "SQ8",
+    "fueleco": "7.8–11.9 L/100km",
+    "diagnostic": "matched GVG model: SQ8"
+  },
+  "audi::a1": {
+    "make": "Audi",
+    "model": "A1",
+    "fueleco": "5.2–7.2 L/100km",
+    "diagnostic": "matched GVG model: A1 Sportback"
+  },
+  "audi::a3": {
+    "make": "Audi",
+    "model": "A3",
+    "fueleco": "4.8–6.6 L/100km",
+    "diagnostic": "matched GVG model: A3 Sedan"
+  },
+  "audi::a3sportback": {
+    "make": "Audi",
+    "model": "A3 Sportback",
+    "fueleco": "1.6–6.8 L/100km",
+    "diagnostic": "matched GVG model: A3 Sportback"
+  },
+  "audi::q2": {
+    "make": "Audi",
+    "model": "Q2",
+    "fueleco": "4.9–7.0 L/100km",
+    "diagnostic": "matched GVG model: Q2"
+  },
+  "bmw::5series": {
+    "make": "BMW",
+    "model": "5-series",
+    "fueleco": "0.0–10.7 L/100km",
+    "diagnostic": "matched GVG model: 5 Series"
+  },
+  "bmw::5seriesgranturismo": {
+    "make": "BMW",
+    "model": "5-series Gran Turismo",
+    "fueleco": "0.0–10.7 L/100km",
+    "diagnostic": "matched GVG model: 5 Series"
+  },
+  "bmw::6series": {
+    "make": "BMW",
+    "model": "6-series",
+    "fueleco": "5.5–10.3 L/100km",
+    "diagnostic": "matched GVG model: 6 Series"
+  },
+  "bmw::6seriesgrancoupe": {
+    "make": "BMW",
+    "model": "6-series Gran Coupe",
+    "fueleco": "5.5–10.3 L/100km",
+    "diagnostic": "matched GVG model: 6 Series"
+  },
+  "bmw::7series": {
+    "make": "BMW",
+    "model": "7-series",
+    "fueleco": "0.0–13.0 L/100km",
+    "diagnostic": "matched GVG model: 7 Series"
+  },
+  "bmw::alpinab5": {
+    "make": "BMW",
+    "model": "Alpina B5",
+    "fueleco": "6.5–12.3 L/100km",
+    "diagnostic": "matched GVG model: Alpina"
+  },
+  "bmw::alpinab7": {
+    "make": "BMW",
+    "model": "Alpina B7",
+    "fueleco": "6.5–12.3 L/100km",
+    "diagnostic": "matched GVG model: Alpina"
+  },
+  "bmw::i5": {
+    "make": "BMW",
+    "model": "i5",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "bmw::i7": {
+    "make": "BMW",
+    "model": "i7",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "bmw::ix": {
+    "make": "BMW",
+    "model": "iX",
+    "fueleco": "0.0 L/100km",
+    "diagnostic": "matched GVG model: iX"
+  },
+  "bmw::ix3": {
+    "make": "BMW",
+    "model": "iX3",
+    "fueleco": "0.0 L/100km",
+    "diagnostic": "matched GVG model: iX3"
+  },
+  "bmw::m5": {
+    "make": "BMW",
+    "model": "M5",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "bmw::m6grancoupe": {
+    "make": "BMW",
+    "model": "M6 Gran Coupe",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "bmw::x3": {
+    "make": "BMW",
+    "model": "X3",
+    "fueleco": "0.0–10.7 L/100km",
+    "diagnostic": "matched GVG model: X3"
+  },
+  "bmw::x4": {
+    "make": "BMW",
+    "model": "X4",
+    "fueleco": "7.3–10.7 L/100km",
+    "diagnostic": "matched GVG model: X4"
+  },
+  "bmw::x5": {
+    "make": "BMW",
+    "model": "X5",
+    "fueleco": "1.9–12.5 L/100km",
+    "diagnostic": "matched GVG model: X5"
+  },
+  "bmw::x6": {
+    "make": "BMW",
+    "model": "X6",
+    "fueleco": "7.1–12.5 L/100km",
+    "diagnostic": "matched GVG model: X6"
+  },
+  "bmw::x7": {
+    "make": "BMW",
+    "model": "X7",
+    "fueleco": "7.3–12.2 L/100km",
+    "diagnostic": "matched GVG model: X7"
+  },
+  "bmw::3series": {
+    "make": "BMW",
+    "model": "3-series",
+    "fueleco": "2.1–10.4 L/100km",
+    "diagnostic": "matched GVG model: 3 Series"
+  },
+  "bmw::4series": {
+    "make": "BMW",
+    "model": "4-series",
+    "fueleco": "0.0–10.4 L/100km",
+    "diagnostic": "matched GVG model: 4 Series"
+  },
+  "bmw::4seriesgrancoupe": {
+    "make": "BMW",
+    "model": "4-series Gran Coupe",
+    "fueleco": "0.0–10.4 L/100km",
+    "diagnostic": "matched GVG model: 4 Series"
+  },
+  "bmw::i4": {
+    "make": "BMW",
+    "model": "i4",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "bmw::ix1": {
+    "make": "BMW",
+    "model": "iX1",
+    "fueleco": "0.0 L/100km",
+    "diagnostic": "matched GVG model: iX"
+  },
+  "bmw::ix2": {
+    "make": "BMW",
+    "model": "ix2",
+    "fueleco": "0.0 L/100km",
+    "diagnostic": "matched GVG model: iX2"
+  },
+  "bmw::m3": {
+    "make": "BMW",
+    "model": "M3",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "bmw::x1": {
+    "make": "BMW",
+    "model": "X1",
+    "fueleco": "0.0–7.8 L/100km",
+    "diagnostic": "matched GVG model: X1"
+  },
+  "bmw::1series": {
+    "make": "BMW",
+    "model": "1-series",
+    "fueleco": "6.4–7.8 L/100km",
+    "diagnostic": "matched GVG model: 1 Series"
+  },
+  "bmw::2series": {
+    "make": "BMW",
+    "model": "2-series",
+    "fueleco": "4.1–10.2 L/100km",
+    "diagnostic": "matched GVG model: 2 Series"
+  },
+  "bmw::2seriesgrancoupe": {
+    "make": "BMW",
+    "model": "2-series Gran Coupe",
+    "fueleco": "4.1–10.2 L/100km",
+    "diagnostic": "matched GVG model: 2 Series"
+  },
+  "bmw::i3": {
+    "make": "BMW",
+    "model": "i3",
+    "fueleco": "0.0–0.7 L/100km",
+    "diagnostic": "matched GVG model: i3"
+  },
+  "bmw::x2": {
+    "make": "BMW",
+    "model": "X2",
+    "fueleco": "5.1–7.8 L/100km",
+    "diagnostic": "matched GVG model: X2"
+  },
+  "byd::atto3": {
+    "make": "BYD",
+    "model": "Atto 3",
+    "fueleco": "0.0 L/100km",
+    "diagnostic": "matched GVG model: ATTO 3"
+  },
+  "byd::seal": {
+    "make": "BYD",
+    "model": "Seal",
+    "fueleco": "0.0 L/100km",
+    "diagnostic": "matched GVG model: SEAL"
+  },
+  "byd::seal06": {
+    "make": "BYD",
+    "model": "Seal 06",
+    "fueleco": "0.0 L/100km",
+    "diagnostic": "matched GVG model: SEAL"
+  },
+  "byd::sealion05": {
+    "make": "BYD",
+    "model": "Sealion 05",
+    "fueleco": "0.0 L/100km",
+    "diagnostic": "matched GVG model: SEAL"
+  },
+  "byd::sealion6": {
+    "make": "BYD",
+    "model": "Sealion 6",
+    "fueleco": "0.8–1.4 L/100km",
+    "diagnostic": "matched GVG model: SEALION 6"
+  },
+  "byd::sealion7": {
+    "make": "BYD",
+    "model": "SEALION 7",
+    "fueleco": "0.0 L/100km",
+    "diagnostic": "matched GVG model: SEALION 7"
+  },
+  "byd::sealion8": {
+    "make": "BYD",
+    "model": "Sealion 8",
+    "fueleco": "1.0–1.1 L/100km",
+    "diagnostic": "matched GVG model: SEALION 8"
+  },
+  "byd::atto1": {
+    "make": "BYD",
+    "model": "ATTO 1",
+    "fueleco": "0.0 L/100km",
+    "diagnostic": "matched GVG model: Atto 1"
+  },
+  "byd::dolphin": {
+    "make": "BYD",
+    "model": "Dolphin",
+    "fueleco": "0.0 L/100km",
+    "diagnostic": "matched GVG model: DOLPHIN"
+  },
+  "byd::shark6": {
+    "make": "BYD",
+    "model": "Shark 6",
+    "fueleco": "1.2–2.0 L/100km",
+    "diagnostic": "matched GVG model: SHARK 6"
+  },
+  "bentley::bentayga": {
+    "make": "Bentley",
+    "model": "Bentayga",
+    "fueleco": "11.4 L/100km",
+    "diagnostic": "matched GVG model: Bentayga V8"
+  },
+  "bentley::flyingspur": {
+    "make": "Bentley",
+    "model": "Flying Spur",
+    "fueleco": "10.9 L/100km",
+    "diagnostic": "matched GVG model: Flying Spur V8"
+  },
+  "bentley::mulsanne": {
+    "make": "Bentley",
+    "model": "Mulsanne",
+    "fueleco": "15.0 L/100km",
+    "diagnostic": "matched GVG model: Mulsanne"
+  },
+  "cadillac::lyriq": {
+    "make": "Cadillac",
+    "model": "LYRIQ",
+    "fueleco": null,
+    "diagnostic": "make not found in GVG dropdown (tried 'Cadillac')"
+  },
+  "cadillac::vistiq": {
+    "make": "Cadillac",
+    "model": "VISTIQ",
+    "fueleco": null,
+    "diagnostic": "make not found in GVG dropdown (tried 'Cadillac')"
+  },
+  "chery::tiggo7": {
+    "make": "Chery",
+    "model": "Tiggo 7",
+    "fueleco": "6.9 L/100km",
+    "diagnostic": "matched GVG model: Tiggo 7"
+  },
+  "chery::tiggo7pro": {
+    "make": "Chery",
+    "model": "Tiggo 7 Pro",
+    "fueleco": "6.9 L/100km",
+    "diagnostic": "matched GVG model: Tiggo 7"
+  },
+  "chery::tiggo8": {
+    "make": "Chery",
+    "model": "Tiggo 8",
+    "fueleco": "1.3 L/100km",
+    "diagnostic": "matched GVG model: Tiggo 8 PHEV"
+  },
+  "chery::tiggo8pro": {
+    "make": "Chery",
+    "model": "Tiggo 8 Pro",
+    "fueleco": "8.1–8.7 L/100km",
+    "diagnostic": "matched GVG model: Tiggo 8 Pro Max"
+  },
+  "chery::tiggo8promax": {
+    "make": "Chery",
+    "model": "Tiggo 8 Pro Max",
+    "fueleco": "8.1–8.7 L/100km",
+    "diagnostic": "matched GVG model: Tiggo 8 Pro Max"
+  },
+  "chery::tiggo9": {
+    "make": "Chery",
+    "model": "Tiggo 9",
+    "fueleco": "1.4 L/100km",
+    "diagnostic": "matched GVG model: Tiggo 9 CSH"
+  },
+  "chery::c5": {
+    "make": "Chery",
+    "model": "C5",
+    "fueleco": "6.9 L/100km",
+    "diagnostic": "matched GVG model: C5"
+  },
+  "chery::e5": {
+    "make": "Chery",
+    "model": "E5",
+    "fueleco": "0.0 L/100km",
+    "diagnostic": "matched GVG model: E5"
+  },
+  "chery::j11": {
+    "make": "Chery",
+    "model": "J11",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "chery::omoda5": {
+    "make": "Chery",
+    "model": "Omoda 5",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "chery::tiggo4": {
+    "make": "Chery",
+    "model": "Tiggo 4",
+    "fueleco": "7.4 L/100km",
+    "diagnostic": "matched GVG model: Tiggo 4"
+  },
+  "chery::tiggo4pro": {
+    "make": "Chery",
+    "model": "Tiggo 4 Pro",
+    "fueleco": "7.4 L/100km",
+    "diagnostic": "matched GVG model: Tiggo 4"
+  },
+  "chrysler::300": {
+    "make": "Chrysler",
+    "model": "300",
+    "fueleco": null,
+    "diagnostic": "make not found in GVG dropdown (tried 'Chrysler')"
+  },
+  "citroen::c4grandpicasso": {
+    "make": "Citroen",
+    "model": "C4 Grand Picasso",
+    "fueleco": "6.1 L/100km",
+    "diagnostic": "matched GVG model: C4"
+  },
+  "citroen::c4picasso": {
+    "make": "Citroen",
+    "model": "C4 Picasso",
+    "fueleco": "6.1 L/100km",
+    "diagnostic": "matched GVG model: C4"
+  },
+  "citroen::c5": {
+    "make": "Citroen",
+    "model": "C5",
+    "fueleco": "1.5–6.0 L/100km",
+    "diagnostic": "matched GVG model: C5X"
+  },
+  "citroen::c5x": {
+    "make": "Citroen",
+    "model": "C5 X",
+    "fueleco": "1.5–6.0 L/100km",
+    "diagnostic": "matched GVG model: C5X"
+  },
+  "citroen::c3": {
+    "make": "Citroen",
+    "model": "C3",
+    "fueleco": "5.2 L/100km",
+    "diagnostic": "matched GVG model: C3"
+  },
+  "citroen::c3picasso": {
+    "make": "Citroen",
+    "model": "C3 Picasso",
+    "fueleco": "5.2 L/100km",
+    "diagnostic": "matched GVG model: C3"
+  },
+  "citroen::c4": {
+    "make": "Citroen",
+    "model": "C4",
+    "fueleco": "6.1 L/100km",
+    "diagnostic": "matched GVG model: C4"
+  },
+  "citroen::c4cactus": {
+    "make": "Citroen",
+    "model": "C4 Cactus",
+    "fueleco": "6.1 L/100km",
+    "diagnostic": "matched GVG model: C4"
+  },
+  "citroen::c5aircross": {
+    "make": "Citroen",
+    "model": "C5 Aircross",
+    "fueleco": "5.7 L/100km",
+    "diagnostic": "matched GVG model: C5 Aircross"
+  },
+  "citroen::ds4": {
+    "make": "Citroen",
+    "model": "DS4",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "citroen::ds5": {
+    "make": "Citroen",
+    "model": "DS5",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "cupra::terramar": {
+    "make": "Cupra",
+    "model": "Terramar",
+    "fueleco": "0.5–8.2 L/100km",
+    "diagnostic": "matched GVG model: Terramar"
+  },
+  "cupra::ateca": {
+    "make": "Cupra",
+    "model": "Ateca",
+    "fueleco": "7.8 L/100km",
+    "diagnostic": "matched GVG model: Ateca"
+  },
+  "cupra::born": {
+    "make": "Cupra",
+    "model": "Born",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "cupra::formentor": {
+    "make": "Cupra",
+    "model": "Formentor",
+    "fueleco": "1.7–8.5 L/100km",
+    "diagnostic": "matched GVG model: Formentor"
+  },
+  "cupra::leon": {
+    "make": "Cupra",
+    "model": "Leon",
+    "fueleco": "0.4–8.1 L/100km",
+    "diagnostic": "matched GVG model: LEON"
+  },
+  "denza::d9": {
+    "make": "DENZA",
+    "model": "D9",
+    "fueleco": "0.0 L/100km",
+    "diagnostic": "matched GVG model: D9"
+  },
+  "denza::b5": {
+    "make": "DENZA",
+    "model": "B5",
+    "fueleco": "1.9 L/100km",
+    "diagnostic": "matched GVG model: B5"
+  },
+  "deepal::e07": {
+    "make": "Deepal",
+    "model": "E07",
+    "fueleco": "0.0 L/100km",
+    "diagnostic": "matched GVG model: E07"
+  },
+  "deepal::s07": {
+    "make": "Deepal",
+    "model": "S07",
+    "fueleco": "0.0 L/100km",
+    "diagnostic": "matched GVG model: S07"
+  },
+  "dodge::journey": {
+    "make": "Dodge",
+    "model": "Journey",
+    "fueleco": null,
+    "diagnostic": "make not found in GVG dropdown (tried 'Dodge')"
+  },
+  "fiat::freemont": {
+    "make": "Fiat",
+    "model": "Freemont",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "fiat::500x": {
+    "make": "Fiat",
+    "model": "500X",
+    "fueleco": "4.8–6.0 L/100km",
+    "diagnostic": "matched GVG model: 500"
+  },
+  "fiat::panda": {
+    "make": "Fiat",
+    "model": "Panda",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "fiat::punto": {
+    "make": "Fiat",
+    "model": "Punto",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "ford::tourneo": {
+    "make": "Ford",
+    "model": "Tourneo",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "ford::mondeohybrid": {
+    "make": "Ford",
+    "model": "Mondeo Hybrid",
+    "fueleco": "5.1–8.5 L/100km",
+    "diagnostic": "matched GVG model: Mondeo"
+  },
+  "ford::endura": {
+    "make": "Ford",
+    "model": "Endura",
+    "fueleco": "6.7 L/100km",
+    "diagnostic": "matched GVG model: ENDURA"
+  },
+  "ford::escape": {
+    "make": "Ford",
+    "model": "Escape",
+    "fueleco": "1.5–8.6 L/100km",
+    "diagnostic": "matched GVG model: Escape"
+  },
+  "ford::everest": {
+    "make": "Ford",
+    "model": "Everest",
+    "fueleco": "7.1–9.5 L/100km",
+    "diagnostic": "matched GVG model: Everest"
+  },
+  "ford::mondeo": {
+    "make": "Ford",
+    "model": "Mondeo",
+    "fueleco": "5.1–8.5 L/100km",
+    "diagnostic": "matched GVG model: Mondeo"
+  },
+  "ford::mustangmache": {
+    "make": "Ford",
+    "model": "Mustang Mach-E",
+    "fueleco": "8.5–13.9 L/100km",
+    "diagnostic": "matched GVG model: Mustang"
+  },
+  "ford::territory": {
+    "make": "Ford",
+    "model": "Territory",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "ford::ecosport": {
+    "make": "Ford",
+    "model": "EcoSport",
+    "fueleco": "5.7–6.9 L/100km",
+    "diagnostic": "matched GVG model: Ecosport"
+  },
+  "ford::falcon": {
+    "make": "Ford",
+    "model": "Falcon",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "ford::fiesta": {
+    "make": "Ford",
+    "model": "Fiesta",
+    "fueleco": "4.9–6.3 L/100km",
+    "diagnostic": "matched GVG model: Fiesta"
+  },
+  "ford::focus": {
+    "make": "Ford",
+    "model": "Focus",
+    "fueleco": "5.7–8.8 L/100km",
+    "diagnostic": "matched GVG model: Focus"
+  },
+  "ford::kuga": {
+    "make": "Ford",
+    "model": "Kuga",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "ford::puma": {
+    "make": "Ford",
+    "model": "Puma",
+    "fueleco": "5.3 L/100km",
+    "diagnostic": "matched GVG model: Puma"
+  },
+  "ford::ranger": {
+    "make": "Ford",
+    "model": "Ranger",
+    "fueleco": "2.9–11.5 L/100km",
+    "diagnostic": "matched GVG model: Ranger"
+  },
+  "foton::sauvana": {
+    "make": "Foton",
+    "model": "Sauvana",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "gac::aionv": {
+    "make": "GAC",
+    "model": "AION V",
+    "fueleco": null,
+    "diagnostic": "make not found in GVG dropdown (tried 'GAC')"
+  },
+  "gwm::havalh6": {
+    "make": "GWM",
+    "model": "Haval H6",
+    "fueleco": "1.0–5.4 L/100km",
+    "diagnostic": "matched GVG model: Haval H6"
+  },
+  "gwm::havaljolion": {
+    "make": "GWM",
+    "model": "Haval Jolion",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "geely::ex5": {
+    "make": "Geely",
+    "model": "EX5",
+    "fueleco": "0.0 L/100km",
+    "diagnostic": "matched GVG model: EX5"
+  },
+  "geely::starrayemi": {
+    "make": "Geely",
+    "model": "Starray EM-i",
+    "fueleco": "2.4 L/100km",
+    "diagnostic": "matched GVG model: STARRAY EM-I"
+  },
+  "genesis::g80": {
+    "make": "Genesis",
+    "model": "G80",
+    "fueleco": "0.0–10.8 L/100km",
+    "diagnostic": "matched GVG model: G80"
+  },
+  "genesis::gv70": {
+    "make": "Genesis",
+    "model": "GV70",
+    "fueleco": "0.0–11.3 L/100km",
+    "diagnostic": "matched GVG model: GV70"
+  },
+  "genesis::gv80": {
+    "make": "Genesis",
+    "model": "GV80",
+    "fueleco": "11.7 L/100km",
+    "diagnostic": "matched GVG model: GV80"
+  },
+  "genesis::g70": {
+    "make": "Genesis",
+    "model": "G70",
+    "fueleco": "8.7–10.6 L/100km",
+    "diagnostic": "matched GVG model: G70"
+  },
+  "genesis::gv60": {
+    "make": "Genesis",
+    "model": "GV60",
+    "fueleco": "0.0 L/100km",
+    "diagnostic": "matched GVG model: GV60"
+  },
+  "greatwall::havalh6": {
+    "make": "Great Wall",
+    "model": "Haval H6",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "greatwall::havalh7": {
+    "make": "Great Wall",
+    "model": "Haval H7",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "greatwall::tank300": {
+    "make": "Great Wall",
+    "model": "Tank 300",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "greatwall::tank500": {
+    "make": "Great Wall",
+    "model": "Tank 500",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "greatwall::havalh9": {
+    "make": "Great Wall",
+    "model": "Haval H9",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "greatwall::cannon": {
+    "make": "Great Wall",
+    "model": "Cannon",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "greatwall::cannonalpha": {
+    "make": "Great Wall",
+    "model": "Cannon Alpha",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "greatwall::havalh2": {
+    "make": "Great Wall",
+    "model": "Haval H2",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "greatwall::ora": {
+    "make": "Great Wall",
+    "model": "Ora",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "greatwall::x240": {
+    "make": "Great Wall",
+    "model": "X240",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "haval::h6": {
+    "make": "Haval",
+    "model": "H6",
+    "fueleco": "5.2–8.3 L/100km",
+    "diagnostic": "matched GVG model: H6"
+  },
+  "haval::h7": {
+    "make": "Haval",
+    "model": "H7",
+    "fueleco": "5.7 L/100km",
+    "diagnostic": "matched GVG model: H7"
+  },
+  "haval::h9": {
+    "make": "Haval",
+    "model": "H9",
+    "fueleco": "10.9–12.1 L/100km",
+    "diagnostic": "matched GVG model: H9"
+  },
+  "haval::jolion": {
+    "make": "Haval",
+    "model": "Jolion",
+    "fueleco": "5.0–8.1 L/100km",
+    "diagnostic": "matched GVG model: Jolion"
+  },
+  "haval::newhavalh6": {
+    "make": "Haval",
+    "model": "New Haval H6",
+    "fueleco": "5.2–8.3 L/100km",
+    "diagnostic": "matched GVG model: H6"
+  },
+  "haval::h2": {
+    "make": "Haval",
+    "model": "H2",
+    "fueleco": "8.2–9.0 L/100km",
+    "diagnostic": "matched GVG model: H2"
+  },
+  "holden::acadia": {
+    "make": "Holden",
+    "model": "Acadia",
+    "fueleco": null,
+    "diagnostic": "make not found in GVG dropdown (tried 'Holden')"
+  },
+  "holden::calais": {
+    "make": "Holden",
+    "model": "Calais",
+    "fueleco": null,
+    "diagnostic": "make not found in GVG dropdown (tried 'Holden')"
+  },
+  "holden::captiva": {
+    "make": "Holden",
+    "model": "Captiva",
+    "fueleco": null,
+    "diagnostic": "make not found in GVG dropdown (tried 'Holden')"
+  },
+  "holden::clubsport": {
+    "make": "Holden",
+    "model": "Clubsport",
+    "fueleco": null,
+    "diagnostic": "make not found in GVG dropdown (tried 'Holden')"
+  },
+  "holden::commodore": {
+    "make": "Holden",
+    "model": "Commodore",
+    "fueleco": null,
+    "diagnostic": "make not found in GVG dropdown (tried 'Holden')"
+  },
+  "holden::equinox": {
+    "make": "Holden",
+    "model": "Equinox",
+    "fueleco": null,
+    "diagnostic": "make not found in GVG dropdown (tried 'Holden')"
+  },
+  "holden::grange": {
+    "make": "Holden",
+    "model": "Grange",
+    "fueleco": null,
+    "diagnostic": "make not found in GVG dropdown (tried 'Holden')"
+  },
+  "holden::trailblazer": {
+    "make": "Holden",
+    "model": "Trailblazer",
+    "fueleco": null,
+    "diagnostic": "make not found in GVG dropdown (tried 'Holden')"
+  },
+  "holden::colorado7": {
+    "make": "Holden",
+    "model": "Colorado 7",
+    "fueleco": null,
+    "diagnostic": "make not found in GVG dropdown (tried 'Holden')"
+  },
+  "holden::zafira": {
+    "make": "Holden",
+    "model": "Zafira",
+    "fueleco": null,
+    "diagnostic": "make not found in GVG dropdown (tried 'Holden')"
+  },
+  "holden::astra": {
+    "make": "Holden",
+    "model": "Astra",
+    "fueleco": null,
+    "diagnostic": "make not found in GVG dropdown (tried 'Holden')"
+  },
+  "holden::barina": {
+    "make": "Holden",
+    "model": "Barina",
+    "fueleco": null,
+    "diagnostic": "make not found in GVG dropdown (tried 'Holden')"
+  },
+  "holden::berlina": {
+    "make": "Holden",
+    "model": "Berlina",
+    "fueleco": null,
+    "diagnostic": "make not found in GVG dropdown (tried 'Holden')"
+  },
+  "holden::caprice": {
+    "make": "Holden",
+    "model": "Caprice",
+    "fueleco": null,
+    "diagnostic": "make not found in GVG dropdown (tried 'Holden')"
+  },
+  "holden::colorado": {
+    "make": "Holden",
+    "model": "Colorado",
+    "fueleco": null,
+    "diagnostic": "make not found in GVG dropdown (tried 'Holden')"
+  },
+  "holden::cruze": {
+    "make": "Holden",
+    "model": "Cruze",
+    "fueleco": null,
+    "diagnostic": "make not found in GVG dropdown (tried 'Holden')"
+  },
+  "holden::epica": {
+    "make": "Holden",
+    "model": "Epica",
+    "fueleco": null,
+    "diagnostic": "make not found in GVG dropdown (tried 'Holden')"
+  },
+  "holden::insignia": {
+    "make": "Holden",
+    "model": "Insignia",
+    "fueleco": null,
+    "diagnostic": "make not found in GVG dropdown (tried 'Holden')"
+  },
+  "holden::malibu": {
+    "make": "Holden",
+    "model": "Malibu",
+    "fueleco": null,
+    "diagnostic": "make not found in GVG dropdown (tried 'Holden')"
+  },
+  "holden::spark": {
+    "make": "Holden",
+    "model": "Spark",
+    "fueleco": null,
+    "diagnostic": "make not found in GVG dropdown (tried 'Holden')"
+  },
+  "holden::sv6": {
+    "make": "Holden",
+    "model": "SV6",
+    "fueleco": null,
+    "diagnostic": "make not found in GVG dropdown (tried 'Holden')"
+  },
+  "holden::trax": {
+    "make": "Holden",
+    "model": "Trax",
+    "fueleco": null,
+    "diagnostic": "make not found in GVG dropdown (tried 'Holden')"
+  },
+  "holden::volt": {
+    "make": "Holden",
+    "model": "Volt",
+    "fueleco": null,
+    "diagnostic": "make not found in GVG dropdown (tried 'Holden')"
+  },
+  "honda::odyssey": {
+    "make": "Honda",
+    "model": "Odyssey",
+    "fueleco": "7.8–8.0 L/100km",
+    "diagnostic": "matched GVG model: Odyssey"
+  },
+  "honda::accord": {
+    "make": "Honda",
+    "model": "Accord",
+    "fueleco": "4.3–6.5 L/100km",
+    "diagnostic": "matched GVG model: Accord"
+  },
+  "honda::crv": {
+    "make": "Honda",
+    "model": "CR-V",
+    "fueleco": "5.5–7.7 L/100km",
+    "diagnostic": "matched GVG model: CR-V"
+  },
+  "honda::accordeuro": {
+    "make": "Honda",
+    "model": "Accord Euro",
+    "fueleco": "4.3–6.5 L/100km",
+    "diagnostic": "matched GVG model: Accord"
+  },
+  "honda::city": {
+    "make": "Honda",
+    "model": "City",
+    "fueleco": "5.8–5.9 L/100km",
+    "diagnostic": "matched GVG model: City"
+  },
+  "honda::civic": {
+    "make": "Honda",
+    "model": "Civic",
+    "fueleco": "4.2–8.8 L/100km",
+    "diagnostic": "matched GVG model: Civic"
+  },
+  "honda::fit": {
+    "make": "Honda",
+    "model": "Fit",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "honda::fitshuttle": {
+    "make": "Honda",
+    "model": "Fit Shuttle",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "honda::grace": {
+    "make": "Honda",
+    "model": "Grace",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "honda::hrv": {
+    "make": "Honda",
+    "model": "HR-V",
+    "fueleco": "4.3–6.9 L/100km",
+    "diagnostic": "matched GVG model: HR-V"
+  },
+  "honda::insight": {
+    "make": "Honda",
+    "model": "Insight",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "honda::jazz": {
+    "make": "Honda",
+    "model": "Jazz",
+    "fueleco": "5.8–6.2 L/100km",
+    "diagnostic": "matched GVG model: Jazz"
+  },
+  "honda::legend": {
+    "make": "Honda",
+    "model": "Legend",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "honda::shuttle": {
+    "make": "Honda",
+    "model": "Shuttle",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "honda::vezel": {
+    "make": "Honda",
+    "model": "Vezel",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "hyundai::imax": {
+    "make": "Hyundai",
+    "model": "iMax",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "hyundai::staria": {
+    "make": "Hyundai",
+    "model": "Staria",
+    "fueleco": "6.5–10.5 L/100km",
+    "diagnostic": "matched GVG model: Staria"
+  },
+  "hyundai::elantra": {
+    "make": "Hyundai",
+    "model": "Elantra",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "hyundai::elexio": {
+    "make": "Hyundai",
+    "model": "Elexio",
+    "fueleco": "0.0 L/100km",
+    "diagnostic": "matched GVG model: Elexio"
+  },
+  "hyundai::genesis": {
+    "make": "Hyundai",
+    "model": "Genesis",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "hyundai::i40": {
+    "make": "Hyundai",
+    "model": "i40",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "hyundai::ioniq5": {
+    "make": "Hyundai",
+    "model": "IONIQ 5",
+    "fueleco": "0.0 L/100km",
+    "diagnostic": "matched GVG model: Ioniq 5"
+  },
+  "hyundai::ioniq6": {
+    "make": "Hyundai",
+    "model": "IONIQ 6",
+    "fueleco": "0.0 L/100km",
+    "diagnostic": "matched GVG model: IONIQ6"
+  },
+  "hyundai::palisade": {
+    "make": "Hyundai",
+    "model": "Palisade",
+    "fueleco": "6.8 L/100km",
+    "diagnostic": "matched GVG model: Palisade"
+  },
+  "hyundai::santafe": {
+    "make": "Hyundai",
+    "model": "Santa Fe",
+    "fueleco": "5.6–9.1 L/100km",
+    "diagnostic": "matched GVG model: Santa Fe"
+  },
+  "hyundai::santafehybrid": {
+    "make": "Hyundai",
+    "model": "Santa Fe Hybrid",
+    "fueleco": "5.6–9.1 L/100km",
+    "diagnostic": "matched GVG model: Santa Fe"
+  },
+  "hyundai::santafexl": {
+    "make": "Hyundai",
+    "model": "Santa Fe XL",
+    "fueleco": "5.6–9.1 L/100km",
+    "diagnostic": "matched GVG model: Santa Fe"
+  },
+  "hyundai::sonata": {
+    "make": "Hyundai",
+    "model": "Sonata",
+    "fueleco": "8.1 L/100km",
+    "diagnostic": "matched GVG model: Sonata"
+  },
+  "hyundai::tucson": {
+    "make": "Hyundai",
+    "model": "Tucson",
+    "fueleco": "4.9–8.1 L/100km",
+    "diagnostic": "matched GVG model: Tucson"
+  },
+  "hyundai::tucsontl": {
+    "make": "Hyundai",
+    "model": "Tucson TL",
+    "fueleco": "4.9–8.1 L/100km",
+    "diagnostic": "matched GVG model: Tucson"
+  },
+  "hyundai::accent": {
+    "make": "Hyundai",
+    "model": "Accent",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "hyundai::i20": {
+    "make": "Hyundai",
+    "model": "i20",
+    "fueleco": "6.9 L/100km",
+    "diagnostic": "matched GVG model: i20N"
+  },
+  "hyundai::i30": {
+    "make": "Hyundai",
+    "model": "i30",
+    "fueleco": "3.9–7.5 L/100km",
+    "diagnostic": "matched GVG model: i30"
+  },
+  "hyundai::i30wagon": {
+    "make": "Hyundai",
+    "model": "i30 Wagon",
+    "fueleco": "3.9–7.5 L/100km",
+    "diagnostic": "matched GVG model: i30"
+  },
+  "hyundai::i45": {
+    "make": "Hyundai",
+    "model": "i45",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "hyundai::iload": {
+    "make": "Hyundai",
+    "model": "iLoad",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "hyundai::ioniq": {
+    "make": "Hyundai",
+    "model": "Ioniq",
+    "fueleco": "0.0 L/100km",
+    "diagnostic": "matched GVG model: Ioniq 5"
+  },
+  "hyundai::ioniqelectric": {
+    "make": "Hyundai",
+    "model": "IONIQ Electric",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "hyundai::ix35": {
+    "make": "Hyundai",
+    "model": "ix35",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "hyundai::kona": {
+    "make": "Hyundai",
+    "model": "Kona",
+    "fueleco": "3.9–7.6 L/100km",
+    "diagnostic": "matched GVG model: Kona"
+  },
+  "hyundai::konaelectric": {
+    "make": "Hyundai",
+    "model": "Kona Electric",
+    "fueleco": "3.9–7.6 L/100km",
+    "diagnostic": "matched GVG model: Kona"
+  },
+  "hyundai::konahybrid": {
+    "make": "Hyundai",
+    "model": "Kona Hybrid",
+    "fueleco": "3.9–7.6 L/100km",
+    "diagnostic": "matched GVG model: Kona"
+  },
+  "hyundai::langdong": {
+    "make": "Hyundai",
+    "model": "Langdong",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "hyundai::veloster": {
+    "make": "Hyundai",
+    "model": "Veloster",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "hyundai::venue": {
+    "make": "Hyundai",
+    "model": "Venue",
+    "fueleco": "7.0–7.2 L/100km",
+    "diagnostic": "matched GVG model: Venue"
+  },
+  "im::im6": {
+    "make": "IM",
+    "model": "IM6",
+    "fueleco": null,
+    "diagnostic": "make not found in GVG dropdown (tried 'IM')"
+  },
+  "infiniti::qx50": {
+    "make": "Infiniti",
+    "model": "QX50",
+    "fueleco": null,
+    "diagnostic": "make not found in GVG dropdown (tried 'Infiniti')"
+  },
+  "infiniti::qx70": {
+    "make": "Infiniti",
+    "model": "QX70",
+    "fueleco": null,
+    "diagnostic": "make not found in GVG dropdown (tried 'Infiniti')"
+  },
+  "infiniti::qx80": {
+    "make": "Infiniti",
+    "model": "QX80",
+    "fueleco": null,
+    "diagnostic": "make not found in GVG dropdown (tried 'Infiniti')"
+  },
+  "infiniti::q50": {
+    "make": "Infiniti",
+    "model": "Q50",
+    "fueleco": null,
+    "diagnostic": "make not found in GVG dropdown (tried 'Infiniti')"
+  },
+  "infiniti::q70": {
+    "make": "Infiniti",
+    "model": "Q70",
+    "fueleco": null,
+    "diagnostic": "make not found in GVG dropdown (tried 'Infiniti')"
+  },
+  "infiniti::qx30": {
+    "make": "Infiniti",
+    "model": "QX30",
+    "fueleco": null,
+    "diagnostic": "make not found in GVG dropdown (tried 'Infiniti')"
+  },
+  "infiniti::fx": {
+    "make": "Infiniti",
+    "model": "FX",
+    "fueleco": null,
+    "diagnostic": "make not found in GVG dropdown (tried 'Infiniti')"
+  },
+  "infiniti::q30": {
+    "make": "Infiniti",
+    "model": "Q30",
+    "fueleco": null,
+    "diagnostic": "make not found in GVG dropdown (tried 'Infiniti')"
+  },
+  "isuzu::mux": {
+    "make": "Isuzu",
+    "model": "MU-X",
+    "fueleco": "7.9–8.1 L/100km",
+    "diagnostic": "matched GVG model: MU-X"
+  },
+  "isuzu::dmax": {
+    "make": "Isuzu",
+    "model": "D-Max",
+    "fueleco": "7.2–8.1 L/100km",
+    "diagnostic": "matched GVG model: D-MAX"
+  },
+  "jac::t9": {
+    "make": "JAC",
+    "model": "T9",
+    "fueleco": null,
+    "diagnostic": "make not found in GVG dropdown (tried 'JAC')"
+  },
+  "jaecoo::j7": {
+    "make": "JAECOO",
+    "model": "J7",
+    "fueleco": "7.0–7.8 L/100km",
+    "diagnostic": "matched GVG model: J7"
+  },
+  "jaecoo::j5": {
+    "make": "JAECOO",
+    "model": "J5",
+    "fueleco": "0.0 L/100km",
+    "diagnostic": "matched GVG model: J5 EV 155kW"
+  },
+  "jaguar::fpace": {
+    "make": "Jaguar",
+    "model": "F-PACE",
+    "fueleco": "11.7 L/100km",
+    "diagnostic": "matched GVG model: F Pace"
+  },
+  "jaguar::ipace": {
+    "make": "Jaguar",
+    "model": "I-PACE",
+    "fueleco": "0.0 L/100km",
+    "diagnostic": "matched GVG model: I-Pace"
+  },
+  "jaguar::xf": {
+    "make": "Jaguar",
+    "model": "XF",
+    "fueleco": "7.4 L/100km",
+    "diagnostic": "matched GVG model: XF"
+  },
+  "jaguar::xj": {
+    "make": "Jaguar",
+    "model": "XJ",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "jaguar::epace": {
+    "make": "Jaguar",
+    "model": "E-PACE",
+    "fueleco": "8.0 L/100km",
+    "diagnostic": "matched GVG model: E-Pace"
+  },
+  "jaguar::xe": {
+    "make": "Jaguar",
+    "model": "XE",
+    "fueleco": "6.9–7.4 L/100km",
+    "diagnostic": "matched GVG model: XE"
+  },
+  "jaguar::xjr": {
+    "make": "Jaguar",
+    "model": "XJR",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "jeep::cherokee": {
+    "make": "Jeep",
+    "model": "Cherokee",
+    "fueleco": "3.2–9.9 L/100km",
+    "diagnostic": "matched GVG model: Grand Cherokee"
+  },
+  "jeep::grandcherokee": {
+    "make": "Jeep",
+    "model": "Grand Cherokee",
+    "fueleco": "3.2–9.9 L/100km",
+    "diagnostic": "matched GVG model: Grand Cherokee"
+  },
+  "jeep::renegade": {
+    "make": "Jeep",
+    "model": "Renegade",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "jeep::compass": {
+    "make": "Jeep",
+    "model": "Compass",
+    "fueleco": "2.1 L/100km",
+    "diagnostic": "matched GVG model: Compass 4xe"
+  },
+  "jeep::patriot": {
+    "make": "Jeep",
+    "model": "Patriot",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "kia::carnival": {
+    "make": "Kia",
+    "model": "Carnival",
+    "fueleco": "5.8–10.8 L/100km",
+    "diagnostic": "matched GVG model: Carnival"
+  },
+  "kia::grandcarnival": {
+    "make": "Kia",
+    "model": "Grand Carnival",
+    "fueleco": "5.8–10.8 L/100km",
+    "diagnostic": "matched GVG model: Carnival"
+  },
+  "kia::ev4": {
+    "make": "Kia",
+    "model": "EV4",
+    "fueleco": "0.0 L/100km",
+    "diagnostic": "matched GVG model: EV4"
+  },
+  "kia::ev5": {
+    "make": "Kia",
+    "model": "EV5",
+    "fueleco": "0.0 L/100km",
+    "diagnostic": "matched GVG model: EV5"
+  },
+  "kia::ev6": {
+    "make": "Kia",
+    "model": "EV6",
+    "fueleco": "0.0 L/100km",
+    "diagnostic": "matched GVG model: EV6"
+  },
+  "kia::ev9": {
+    "make": "Kia",
+    "model": "EV9",
+    "fueleco": "0.0 L/100km",
+    "diagnostic": "matched GVG model: EV9"
+  },
+  "kia::k4": {
+    "make": "Kia",
+    "model": "K4",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "kia::optima": {
+    "make": "Kia",
+    "model": "Optima",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "kia::rondo": {
+    "make": "Kia",
+    "model": "Rondo",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "kia::sorento": {
+    "make": "Kia",
+    "model": "Sorento",
+    "fueleco": "1.6–10.0 L/100km",
+    "diagnostic": "matched GVG model: Sorento"
+  },
+  "kia::sportage": {
+    "make": "Kia",
+    "model": "Sportage",
+    "fueleco": "4.9–8.1 L/100km",
+    "diagnostic": "matched GVG model: Sportage"
+  },
+  "kia::sportagehybrid": {
+    "make": "Kia",
+    "model": "Sportage Hybrid",
+    "fueleco": "4.9–8.1 L/100km",
+    "diagnostic": "matched GVG model: Sportage"
+  },
+  "kia::sportager": {
+    "make": "Kia",
+    "model": "Sportage R",
+    "fueleco": "4.9–8.1 L/100km",
+    "diagnostic": "matched GVG model: Sportage"
+  },
+  "kia::stinger": {
+    "make": "Kia",
+    "model": "Stinger",
+    "fueleco": "8.8–10.2 L/100km",
+    "diagnostic": "matched GVG model: Stinger"
+  },
+  "kia::cerato": {
+    "make": "Kia",
+    "model": "Cerato",
+    "fueleco": "6.8–7.4 L/100km",
+    "diagnostic": "matched GVG model: Cerato Hatch"
+  },
+  "kia::ev3": {
+    "make": "Kia",
+    "model": "EV3",
+    "fueleco": "0.0 L/100km",
+    "diagnostic": "matched GVG model: EV3"
+  },
+  "kia::niro": {
+    "make": "Kia",
+    "model": "Niro",
+    "fueleco": "0.0–4.4 L/100km",
+    "diagnostic": "matched GVG model: Niro"
+  },
+  "kia::niroev": {
+    "make": "Kia",
+    "model": "Niro EV",
+    "fueleco": "0.0–4.4 L/100km",
+    "diagnostic": "matched GVG model: Niro"
+  },
+  "kia::niroplus": {
+    "make": "Kia",
+    "model": "Niro Plus",
+    "fueleco": "0.0–4.3 L/100km",
+    "diagnostic": "matched GVG model: Niro Plus"
+  },
+  "kia::picanto": {
+    "make": "Kia",
+    "model": "Picanto",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "kia::rio": {
+    "make": "Kia",
+    "model": "Rio",
+    "fueleco": "5.3–6.0 L/100km",
+    "diagnostic": "matched GVG model: Rio"
+  },
+  "kia::seltos": {
+    "make": "Kia",
+    "model": "Seltos",
+    "fueleco": "6.9–7.6 L/100km",
+    "diagnostic": "matched GVG model: Seltos"
+  },
+  "kia::soul": {
+    "make": "Kia",
+    "model": "Soul",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "kia::stonic": {
+    "make": "Kia",
+    "model": "Stonic",
+    "fueleco": "5.0–6.7 L/100km",
+    "diagnostic": "matched GVG model: Stonic"
+  },
+  "ldv::g10": {
+    "make": "LDV",
+    "model": "G10",
+    "fueleco": "8.7–11.7 L/100km",
+    "diagnostic": "matched GVG model: G10 MPV"
+  },
+  "ldv::mifa": {
+    "make": "LDV",
+    "model": "Mifa",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "ldv::mifa9": {
+    "make": "LDV",
+    "model": "MIFA 9",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "ldv::d90": {
+    "make": "LDV",
+    "model": "D90",
+    "fueleco": "9.1–10.9 L/100km",
+    "diagnostic": "matched GVG model: D90"
+  },
+  "ldv::et60": {
+    "make": "LDV",
+    "model": "eT60",
+    "fueleco": "0.0 L/100km",
+    "diagnostic": "matched GVG model: eT60"
+  },
+  "ldv::t60": {
+    "make": "LDV",
+    "model": "T60",
+    "fueleco": "8.5 L/100km",
+    "diagnostic": "matched GVG model: T60"
+  },
+  "lamborghini::urus": {
+    "make": "Lamborghini",
+    "model": "Urus",
+    "fueleco": "12.7 L/100km",
+    "diagnostic": "matched GVG model: URUS"
+  },
+  "landrover::defender": {
+    "make": "Land Rover",
+    "model": "Defender",
+    "fueleco": "3.1–13.1 L/100km",
+    "diagnostic": "matched GVG model: Defender"
+  },
+  "landrover::discovery": {
+    "make": "Land Rover",
+    "model": "Discovery",
+    "fueleco": "7.5–9.2 L/100km",
+    "diagnostic": "matched GVG model: Discovery"
+  },
+  "landrover::rangerover": {
+    "make": "Land Rover",
+    "model": "Range Rover",
+    "fueleco": "1.6–11.8 L/100km",
+    "diagnostic": "matched GVG model: Range Rover"
+  },
+  "landrover::rangeroversport": {
+    "make": "Land Rover",
+    "model": "Range Rover Sport",
+    "fueleco": "1.6–12.0 L/100km",
+    "diagnostic": "matched GVG model: Range Rover Sport"
+  },
+  "landrover::rangerovervelar": {
+    "make": "Land Rover",
+    "model": "Range Rover Velar",
+    "fueleco": "2.2–9.1 L/100km",
+    "diagnostic": "matched GVG model: Range Rover Velar"
+  },
+  "landrover::rangerovervogue": {
+    "make": "Land Rover",
+    "model": "Range Rover Vogue",
+    "fueleco": "1.6–11.8 L/100km; 20.2–25.6 kWh/100km",
+    "diagnostic": "matched GVG model: Range Rover"
+  },
+  "landrover::discoverysport": {
+    "make": "Land Rover",
+    "model": "Discovery Sport",
+    "fueleco": "2.1–8.4 L/100km",
+    "diagnostic": "matched GVG model: Discovery Sport"
+  },
+  "landrover::rangeroverevoque": {
+    "make": "Land Rover",
+    "model": "Range Rover Evoque",
+    "fueleco": "2.1–8.3 L/100km",
+    "diagnostic": "matched GVG model: Range Rover Evoque"
+  },
+  "landrover::freelander": {
+    "make": "Land Rover",
+    "model": "Freelander",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "leapmotor::b10": {
+    "make": "Leapmotor",
+    "model": "B10",
+    "fueleco": "0.0–0.9 L/100km",
+    "diagnostic": "matched GVG model: B10"
+  },
+  "leapmotor::c10": {
+    "make": "Leapmotor",
+    "model": "c10",
+    "fueleco": "0.0–0.9 L/100km",
+    "diagnostic": "matched GVG model: C10"
+  },
+  "lexus::es": {
+    "make": "Lexus",
+    "model": "ES",
+    "fueleco": "0.0 L/100km",
+    "diagnostic": "matched GVG model: ES"
+  },
+  "lexus::gs": {
+    "make": "Lexus",
+    "model": "GS",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "lexus::ls": {
+    "make": "Lexus",
+    "model": "LS",
+    "fueleco": "10.0 L/100km",
+    "diagnostic": "matched GVG model: LS 500"
+  },
+  "lexus::lx": {
+    "make": "Lexus",
+    "model": "LX",
+    "fueleco": "12.1 L/100km",
+    "diagnostic": "matched GVG model: LX 600"
+  },
+  "lexus::nx": {
+    "make": "Lexus",
+    "model": "NX",
+    "fueleco": "1.3–8.4 L/100km",
+    "diagnostic": "matched GVG model: NX"
+  },
+  "lexus::rx": {
+    "make": "Lexus",
+    "model": "RX",
+    "fueleco": "9.6 L/100km",
+    "diagnostic": "matched GVG model: RX350"
+  },
+  "lexus::rx350": {
+    "make": "Lexus",
+    "model": "RX 350",
+    "fueleco": "9.6 L/100km",
+    "diagnostic": "matched GVG model: RX350"
+  },
+  "lexus::rxl": {
+    "make": "Lexus",
+    "model": "RX L",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "lexus::rz450e": {
+    "make": "Lexus",
+    "model": "RZ 450e",
+    "fueleco": "0.0 L/100km",
+    "diagnostic": "matched GVG model: RZ 450e"
+  },
+  "lexus::hs": {
+    "make": "Lexus",
+    "model": "HS",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "lexus::is": {
+    "make": "Lexus",
+    "model": "IS",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "lexus::ux": {
+    "make": "Lexus",
+    "model": "UX",
+    "fueleco": "5.8 L/100km",
+    "diagnostic": "matched GVG model: UX200"
+  },
+  "lexus::lm": {
+    "make": "Lexus",
+    "model": "LM",
+    "fueleco": "6.6 L/100km",
+    "diagnostic": "matched GVG model: LM 500h"
+  },
+  "lexus::ct": {
+    "make": "Lexus",
+    "model": "CT",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "lexus::ct200h": {
+    "make": "Lexus",
+    "model": "CT200h",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "lexus::lbx": {
+    "make": "Lexus",
+    "model": "LBX",
+    "fueleco": "3.8 L/100km",
+    "diagnostic": "matched GVG model: LBX"
+  },
+  "lexus::rz": {
+    "make": "Lexus",
+    "model": "RZ",
+    "fueleco": "0.0 L/100km",
+    "diagnostic": "matched GVG model: RZ 450e"
+  },
+  "mg::gs": {
+    "make": "MG",
+    "model": "GS",
+    "fueleco": "7.3–9.6 L/100km",
+    "diagnostic": "matched GVG model: GS"
+  },
+  "mg::hs": {
+    "make": "MG",
+    "model": "HS",
+    "fueleco": "1.7–9.5 L/100km",
+    "diagnostic": "matched GVG model: HS"
+  },
+  "mg::hsphev": {
+    "make": "MG",
+    "model": "HS PHEV",
+    "fueleco": "1.7–9.5 L/100km",
+    "diagnostic": "matched GVG model: HS"
+  },
+  "mg::im5": {
+    "make": "MG",
+    "model": "IM5",
+    "fueleco": "0.0 L/100km",
+    "diagnostic": "matched GVG model: IM IM5"
+  },
+  "mg::im6": {
+    "make": "MG",
+    "model": "IM6",
+    "fueleco": "0.0 L/100km",
+    "diagnostic": "matched GVG model: IM IM6"
+  },
+  "mg::mg7": {
+    "make": "MG",
+    "model": "MG 7",
+    "fueleco": "8.0 L/100km",
+    "diagnostic": "matched GVG model: MG7"
+  },
+  "mg::mgs5ev": {
+    "make": "MG",
+    "model": "MGS5 EV",
+    "fueleco": "0.0 L/100km",
+    "diagnostic": "matched GVG model: MGS5 EV"
+  },
+  "mg::qs": {
+    "make": "MG",
+    "model": "QS",
+    "fueleco": "8.4–8.8 L/100km",
+    "diagnostic": "matched GVG model: QS"
+  },
+  "mg::4ev": {
+    "make": "MG",
+    "model": "4 EV",
+    "fueleco": "0.0 L/100km",
+    "diagnostic": "matched GVG model: MG4 EV Urban"
+  },
+  "mg::mg3": {
+    "make": "MG",
+    "model": "MG 3",
+    "fueleco": "4.3–6.7 L/100km",
+    "diagnostic": "matched GVG model: MG3"
+  },
+  "mg::mg6": {
+    "make": "MG",
+    "model": "MG 6",
+    "fueleco": "7.8 L/100km",
+    "diagnostic": "matched GVG model: MG6"
+  },
+  "mg::mg6plus": {
+    "make": "MG",
+    "model": "MG 6 Plus",
+    "fueleco": "7.8 L/100km",
+    "diagnostic": "matched GVG model: MG6"
+  },
+  "mg::mg4": {
+    "make": "MG",
+    "model": "MG4",
+    "fueleco": "0.0 L/100km",
+    "diagnostic": "matched GVG model: MG4"
+  },
+  "mg::zs": {
+    "make": "MG",
+    "model": "ZS",
+    "fueleco": "4.7–7.1 L/100km",
+    "diagnostic": "matched GVG model: ZS"
+  },
+  "mg::zsev": {
+    "make": "MG",
+    "model": "ZS EV",
+    "fueleco": "0.0 L/100km",
+    "diagnostic": "matched GVG model: ZS EV"
+  },
+  "mg::zst": {
+    "make": "MG",
+    "model": "ZST",
+    "fueleco": "7.1 L/100km",
+    "diagnostic": "matched GVG model: ZST"
+  },
+  "mahindra::xuv500": {
+    "make": "Mahindra",
+    "model": "XUV500",
+    "fueleco": null,
+    "diagnostic": "make not found in GVG dropdown (tried 'Mahindra')"
+  },
+  "mahindra::xuv700": {
+    "make": "Mahindra",
+    "model": "XUV700",
+    "fueleco": null,
+    "diagnostic": "make not found in GVG dropdown (tried 'Mahindra')"
+  },
+  "mahindra::xuv3x0": {
+    "make": "Mahindra",
+    "model": "XUV 3X0",
+    "fueleco": null,
+    "diagnostic": "make not found in GVG dropdown (tried 'Mahindra')"
+  },
+  "maserati::ghibli": {
+    "make": "Maserati",
+    "model": "Ghibli",
+    "fueleco": null,
+    "diagnostic": "make not found in GVG dropdown (tried 'Maserati')"
+  },
+  "maserati::grecale": {
+    "make": "Maserati",
+    "model": "Grecale",
+    "fueleco": null,
+    "diagnostic": "make not found in GVG dropdown (tried 'Maserati')"
+  },
+  "maserati::levante": {
+    "make": "Maserati",
+    "model": "Levante",
+    "fueleco": null,
+    "diagnostic": "make not found in GVG dropdown (tried 'Maserati')"
+  },
+  "maserati::quattroporte": {
+    "make": "Maserati",
+    "model": "Quattroporte",
+    "fueleco": null,
+    "diagnostic": "make not found in GVG dropdown (tried 'Maserati')"
+  },
+  "mazda::cx5": {
+    "make": "Mazda",
+    "model": "CX-5",
+    "fueleco": "6.0–8.2 L/100km",
+    "diagnostic": "matched GVG model: CX-5"
+  },
+  "mazda::cx60": {
+    "make": "Mazda",
+    "model": "CX-60",
+    "fueleco": "2.1–7.5 L/100km",
+    "diagnostic": "matched GVG model: CX-60"
+  },
+  "mazda::cx8": {
+    "make": "Mazda",
+    "model": "CX-8",
+    "fueleco": "5.7–8.1 L/100km",
+    "diagnostic": "matched GVG model: CX-8"
+  },
+  "mazda::cx80": {
+    "make": "Mazda",
+    "model": "CX-80",
+    "fueleco": "2.7–8.4 L/100km",
+    "diagnostic": "matched GVG model: CX-80"
+  },
+  "mazda::cx9": {
+    "make": "Mazda",
+    "model": "CX-9",
+    "fueleco": "8.4–8.8 L/100km",
+    "diagnostic": "matched GVG model: CX-9"
+  },
+  "mazda::cx90": {
+    "make": "Mazda",
+    "model": "CX-90",
+    "fueleco": "5.4–8.2 L/100km",
+    "diagnostic": "matched GVG model: CX-90"
+  },
+  "mazda::mazda6": {
+    "make": "Mazda",
+    "model": "MAZDA6",
+    "fueleco": "5.3–7.6 L/100km",
+    "diagnostic": "matched GVG model: 6"
+  },
+  "mazda::axela": {
+    "make": "Mazda",
+    "model": "Axela",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "mazda::bt50": {
+    "make": "Mazda",
+    "model": "BT-50",
+    "fueleco": "6.3–8.0 L/100km",
+    "diagnostic": "matched GVG model: BT-50"
+  },
+  "mazda::cx3": {
+    "make": "Mazda",
+    "model": "CX-3",
+    "fueleco": "4.8–6.7 L/100km",
+    "diagnostic": "matched GVG model: CX-3"
+  },
+  "mazda::cx30": {
+    "make": "Mazda",
+    "model": "CX-30",
+    "fueleco": "5.7–6.8 L/100km",
+    "diagnostic": "matched GVG model: CX-30"
+  },
+  "mazda::cx7": {
+    "make": "Mazda",
+    "model": "CX-7",
+    "fueleco": "5.4–8.1 L/100km",
+    "diagnostic": "matched GVG model: CX-70"
+  },
+  "mazda::mazda2": {
+    "make": "Mazda",
+    "model": "MAZDA2",
+    "fueleco": "4.9–5.5 L/100km",
+    "diagnostic": "matched GVG model: 2"
+  },
+  "mazda::mazda3": {
+    "make": "Mazda",
+    "model": "MAZDA3",
+    "fueleco": "5.3–6.6 L/100km",
+    "diagnostic": "matched GVG model: 3"
+  },
+  "mazda::mx30": {
+    "make": "Mazda",
+    "model": "MX-30",
+    "fueleco": "0.0–6.4 L/100km",
+    "diagnostic": "matched GVG model: MX-30"
+  },
+  "mazda::sp25": {
+    "make": "Mazda",
+    "model": "SP25",
+    "fueleco": "4.9–5.5 L/100km",
+    "diagnostic": "matched GVG model: 2"
+  },
+  "mercedesbenz::clsclass": {
+    "make": "Mercedes-Benz",
+    "model": "CLS-Class",
+    "fueleco": "8.7–9.2 L/100km",
+    "diagnostic": "matched GVG model: CLS Class"
+  },
+  "mercedesbenz::e200": {
+    "make": "Mercedes-Benz",
+    "model": "E 200",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "mercedesbenz::e220": {
+    "make": "Mercedes-Benz",
+    "model": "E 220",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "mercedesbenz::e300": {
+    "make": "Mercedes-Benz",
+    "model": "E 300",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "mercedesbenz::eclass": {
+    "make": "Mercedes-Benz",
+    "model": "E-Class",
+    "fueleco": "1.7–12.3 L/100km",
+    "diagnostic": "matched GVG model: E Class"
+  },
+  "mercedesbenz::e350e": {
+    "make": "Mercedes-Benz",
+    "model": "E350e",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "mercedesbenz::eqb": {
+    "make": "Mercedes-Benz",
+    "model": "EQB",
+    "fueleco": "0.0 L/100km",
+    "diagnostic": "matched GVG model: EQB"
+  },
+  "mercedesbenz::eqc": {
+    "make": "Mercedes-Benz",
+    "model": "EQC",
+    "fueleco": "0.0 L/100km",
+    "diagnostic": "matched GVG model: EQC Class"
+  },
+  "mercedesbenz::eqe": {
+    "make": "Mercedes-Benz",
+    "model": "EQE",
+    "fueleco": "0.0 L/100km",
+    "diagnostic": "matched GVG model: EQE"
+  },
+  "mercedesbenz::eqesuv": {
+    "make": "Mercedes-Benz",
+    "model": "EQE SUV",
+    "fueleco": "0.0 L/100km",
+    "diagnostic": "matched GVG model: EQE SUV"
+  },
+  "mercedesbenz::eqs": {
+    "make": "Mercedes-Benz",
+    "model": "EQS",
+    "fueleco": "0.0 L/100km",
+    "diagnostic": "matched GVG model: EQS"
+  },
+  "mercedesbenz::gclass": {
+    "make": "Mercedes-Benz",
+    "model": "G-Class",
+    "fueleco": "0.0–15.3 L/100km",
+    "diagnostic": "matched GVG model: G Class"
+  },
+  "mercedesbenz::glclass": {
+    "make": "Mercedes-Benz",
+    "model": "GL-Class",
+    "fueleco": "0.0–9.3 L/100km",
+    "diagnostic": "matched GVG model: CLA"
+  },
+  "mercedesbenz::glcclass": {
+    "make": "Mercedes-Benz",
+    "model": "GLC-Class",
+    "fueleco": "2.4–12.2 L/100km",
+    "diagnostic": "matched GVG model: GLC Class"
+  },
+  "mercedesbenz::gleclass": {
+    "make": "Mercedes-Benz",
+    "model": "GLE-Class",
+    "fueleco": "6.6–12.6 L/100km",
+    "diagnostic": "matched GVG model: GLE Class"
+  },
+  "mercedesbenz::glsclass": {
+    "make": "Mercedes-Benz",
+    "model": "GLS-Class",
+    "fueleco": "7.6–13.0 L/100km",
+    "diagnostic": "matched GVG model: GLS Class"
+  },
+  "mercedesbenz::sclass": {
+    "make": "Mercedes-Benz",
+    "model": "S-Class",
+    "fueleco": "8.2–13.6 L/100km",
+    "diagnostic": "matched GVG model: S Class"
+  },
+  "mercedesbenz::eqv": {
+    "make": "Mercedes-Benz",
+    "model": "EQV",
+    "fueleco": "0.0 L/100km",
+    "diagnostic": "matched GVG model: EQV"
+  },
+  "mercedesbenz::evito": {
+    "make": "Mercedes-Benz",
+    "model": "eVito",
+    "fueleco": "0.0 L/100km",
+    "diagnostic": "matched GVG model: eVito"
+  },
+  "mercedesbenz::evitotourer": {
+    "make": "Mercedes-Benz",
+    "model": "eVito Tourer",
+    "fueleco": "0.0 L/100km",
+    "diagnostic": "matched GVG model: eVito"
+  },
+  "mercedesbenz::vclass": {
+    "make": "Mercedes-Benz",
+    "model": "V-Class",
+    "fueleco": "6.3–7.2 L/100km",
+    "diagnostic": "matched GVG model: V Class"
+  },
+  "mercedesbenz::valente": {
+    "make": "Mercedes-Benz",
+    "model": "Valente",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "mercedesbenz::viano": {
+    "make": "Mercedes-Benz",
+    "model": "Viano",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "mercedesbenz::vito": {
+    "make": "Mercedes-Benz",
+    "model": "Vito",
+    "fueleco": "6.1–7.4 L/100km",
+    "diagnostic": "matched GVG model: Vito"
+  },
+  "mercedesbenz::vitotourer": {
+    "make": "Mercedes-Benz",
+    "model": "Vito Tourer",
+    "fueleco": "6.1–7.4 L/100km",
+    "diagnostic": "matched GVG model: Vito"
+  },
+  "mercedesbenz::c200": {
+    "make": "Mercedes-Benz",
+    "model": "C 200",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "mercedesbenz::c250": {
+    "make": "Mercedes-Benz",
+    "model": "C 250",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "mercedesbenz::c300": {
+    "make": "Mercedes-Benz",
+    "model": "C 300",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "mercedesbenz::cclass": {
+    "make": "Mercedes-Benz",
+    "model": "C-Class",
+    "fueleco": "1.5–10.7 L/100km",
+    "diagnostic": "matched GVG model: C Class"
+  },
+  "mercedesbenz::claclass": {
+    "make": "Mercedes-Benz",
+    "model": "CLA-Class",
+    "fueleco": "5.7–8.9 L/100km",
+    "diagnostic": "matched GVG model: CLA Class"
+  },
+  "mercedesbenz::eqa": {
+    "make": "Mercedes-Benz",
+    "model": "EQA",
+    "fueleco": "0.0 L/100km",
+    "diagnostic": "matched GVG model: EQA Class"
+  },
+  "mercedesbenz::eqssuv": {
+    "make": "Mercedes-Benz",
+    "model": "EQS SUV",
+    "fueleco": "0.0 L/100km",
+    "diagnostic": "matched GVG model: EQS SUV"
+  },
+  "mercedesbenz::glaclass": {
+    "make": "Mercedes-Benz",
+    "model": "GLA-Class",
+    "fueleco": "6.2–9.6 L/100km",
+    "diagnostic": "matched GVG model: GLA Class"
+  },
+  "mercedesbenz::glbclass": {
+    "make": "Mercedes-Benz",
+    "model": "GLB-Class",
+    "fueleco": "6.5–8.3 L/100km",
+    "diagnostic": "matched GVG model: GLB Class"
+  },
+  "mercedesbenz::rclass": {
+    "make": "Mercedes-Benz",
+    "model": "R-Class",
+    "fueleco": "0.0–9.3 L/100km",
+    "diagnostic": "matched GVG model: CLA"
+  },
+  "mercedesbenz::aclass": {
+    "make": "Mercedes-Benz",
+    "model": "A-Class",
+    "fueleco": "1.6–8.9 L/100km",
+    "diagnostic": "matched GVG model: A Class"
+  },
+  "mercedesbenz::bclass": {
+    "make": "Mercedes-Benz",
+    "model": "B-Class",
+    "fueleco": "5.7 L/100km",
+    "diagnostic": "matched GVG model: B Class"
+  },
+  "mercedesbenz::b200": {
+    "make": "Mercedes-Benz",
+    "model": "B200",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "mercedesbenz::mclass": {
+    "make": "Mercedes-Benz",
+    "model": "M-Class",
+    "fueleco": "0.0–9.3 L/100km",
+    "diagnostic": "matched GVG model: CLA"
+  },
+  "mercedesbenz::mlclass": {
+    "make": "Mercedes-Benz",
+    "model": "ML Class",
+    "fueleco": "0.0–9.3 L/100km",
+    "diagnostic": "matched GVG model: CLA"
+  },
+  "mercedesbenz::sprinter": {
+    "make": "Mercedes-Benz",
+    "model": "Sprinter",
+    "fueleco": "10.8 L/100km",
+    "diagnostic": "matched GVG model: Sprinter"
+  },
+  "mercedesbenz::xclass": {
+    "make": "Mercedes-Benz",
+    "model": "X-Class",
+    "fueleco": "0.0–9.3 L/100km",
+    "diagnostic": "matched GVG model: CLA"
+  },
+  "mini::clubman": {
+    "make": "Mini",
+    "model": "Clubman",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "mini::cooper": {
+    "make": "Mini",
+    "model": "Cooper",
+    "fueleco": "0.0–6.3 L/100km",
+    "diagnostic": "matched GVG model: Cooper"
+  },
+  "mini::countryman": {
+    "make": "Mini",
+    "model": "Countryman",
+    "fueleco": "0.0–7.7 L/100km",
+    "diagnostic": "matched GVG model: Countryman"
+  },
+  "mitsubishi::eclipse": {
+    "make": "Mitsubishi",
+    "model": "Eclipse",
+    "fueleco": "1.9–7.7 L/100km",
+    "diagnostic": "matched GVG model: Eclipse Cross"
+  },
+  "mitsubishi::eclipsecross": {
+    "make": "Mitsubishi",
+    "model": "Eclipse Cross",
+    "fueleco": "1.9–7.7 L/100km",
+    "diagnostic": "matched GVG model: Eclipse Cross"
+  },
+  "mitsubishi::lancer": {
+    "make": "Mitsubishi",
+    "model": "Lancer",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "mitsubishi::outlander": {
+    "make": "Mitsubishi",
+    "model": "Outlander",
+    "fueleco": "7.5–8.1 L/100km",
+    "diagnostic": "matched GVG model: Outlander"
+  },
+  "mitsubishi::outlanderphev": {
+    "make": "Mitsubishi",
+    "model": "Outlander PHEV",
+    "fueleco": "1.2 L/100km",
+    "diagnostic": "matched GVG model: Outlander PHEV"
+  },
+  "mitsubishi::outlandersport": {
+    "make": "Mitsubishi",
+    "model": "Outlander Sport",
+    "fueleco": "7.5–8.1 L/100km",
+    "diagnostic": "matched GVG model: Outlander"
+  },
+  "mitsubishi::pajero": {
+    "make": "Mitsubishi",
+    "model": "Pajero",
+    "fueleco": "8.0 L/100km",
+    "diagnostic": "matched GVG model: Pajero Sport"
+  },
+  "mitsubishi::pajerosport": {
+    "make": "Mitsubishi",
+    "model": "Pajero Sport",
+    "fueleco": "8.0 L/100km",
+    "diagnostic": "matched GVG model: Pajero Sport"
+  },
+  "mitsubishi::challenger": {
+    "make": "Mitsubishi",
+    "model": "Challenger",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "mitsubishi::asx": {
+    "make": "Mitsubishi",
+    "model": "ASX",
+    "fueleco": "6.4 L/100km",
+    "diagnostic": "matched GVG model: ASX"
+  },
+  "mitsubishi::colt": {
+    "make": "Mitsubishi",
+    "model": "Colt",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "mitsubishi::imiev": {
+    "make": "Mitsubishi",
+    "model": "i-Miev",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "mitsubishi::mirage": {
+    "make": "Mitsubishi",
+    "model": "Mirage",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "mitsubishi::triton": {
+    "make": "Mitsubishi",
+    "model": "Triton",
+    "fueleco": "7.4–8.6 L/100km",
+    "diagnostic": "matched GVG model: Triton"
+  },
+  "nissan::elgrand": {
+    "make": "Nissan",
+    "model": "Elgrand",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "nissan::serena": {
+    "make": "Nissan",
+    "model": "Serena",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "nissan::altima": {
+    "make": "Nissan",
+    "model": "Altima",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "nissan::ariya": {
+    "make": "Nissan",
+    "model": "Ariya",
+    "fueleco": "0.0 L/100km",
+    "diagnostic": "matched GVG model: Ariya"
+  },
+  "nissan::pathfinder": {
+    "make": "Nissan",
+    "model": "Pathfinder",
+    "fueleco": "10.0–10.5 L/100km",
+    "diagnostic": "matched GVG model: Pathfinder"
+  },
+  "nissan::xtrail": {
+    "make": "Nissan",
+    "model": "X-Trail",
+    "fueleco": "6.1–7.8 L/100km",
+    "diagnostic": "matched GVG model: X-Trail"
+  },
+  "nissan::almera": {
+    "make": "Nissan",
+    "model": "Almera",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "nissan::dualis": {
+    "make": "Nissan",
+    "model": "Dualis",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "nissan::juke": {
+    "make": "Nissan",
+    "model": "Juke",
+    "fueleco": "5.8 L/100km",
+    "diagnostic": "matched GVG model: Juke"
+  },
+  "nissan::leaf": {
+    "make": "Nissan",
+    "model": "LEAF",
+    "fueleco": "0.0 L/100km",
+    "diagnostic": "matched GVG model: Leaf"
+  },
+  "nissan::maxima": {
+    "make": "Nissan",
+    "model": "Maxima",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "nissan::micra": {
+    "make": "Nissan",
+    "model": "Micra",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "nissan::murano": {
+    "make": "Nissan",
+    "model": "Murano",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "nissan::navara": {
+    "make": "Nissan",
+    "model": "Navara",
+    "fueleco": "7.2–8.1 L/100km",
+    "diagnostic": "matched GVG model: Navara"
+  },
+  "nissan::note": {
+    "make": "Nissan",
+    "model": "Note",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "nissan::pulsar": {
+    "make": "Nissan",
+    "model": "Pulsar",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "nissan::qashqai": {
+    "make": "Nissan",
+    "model": "Qashqai",
+    "fueleco": "4.8–6.1 L/100km",
+    "diagnostic": "matched GVG model: Qashqai"
+  },
+  "nissan::qashqai2": {
+    "make": "Nissan",
+    "model": "Qashqai+2",
+    "fueleco": "4.8–6.1 L/100km",
+    "diagnostic": "matched GVG model: Qashqai"
+  },
+  "nissan::tiida": {
+    "make": "Nissan",
+    "model": "Tiida",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "omoda::9superhybrid": {
+    "make": "Omoda",
+    "model": "9 Super Hybrid",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "omoda::c5": {
+    "make": "Omoda",
+    "model": "C5",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "opel::astra": {
+    "make": "Opel",
+    "model": "Astra",
+    "fueleco": null,
+    "diagnostic": "make not found in GVG dropdown (tried 'Opel')"
+  },
+  "opel::corsa": {
+    "make": "Opel",
+    "model": "Corsa",
+    "fueleco": null,
+    "diagnostic": "make not found in GVG dropdown (tried 'Opel')"
+  },
+  "opel::insignia": {
+    "make": "Opel",
+    "model": "Insignia",
+    "fueleco": null,
+    "diagnostic": "make not found in GVG dropdown (tried 'Opel')"
+  },
+  "peugeot::207": {
+    "make": "Peugeot",
+    "model": "207",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "peugeot::208": {
+    "make": "Peugeot",
+    "model": "208",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "peugeot::308": {
+    "make": "Peugeot",
+    "model": "308",
+    "fueleco": "1.4–5.3 L/100km",
+    "diagnostic": "matched GVG model: 308"
+  },
+  "peugeot::407": {
+    "make": "Peugeot",
+    "model": "407",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "peugeot::508": {
+    "make": "Peugeot",
+    "model": "508",
+    "fueleco": "1.5–5.5 L/100km",
+    "diagnostic": "matched GVG model: 508"
+  },
+  "peugeot::2008": {
+    "make": "Peugeot",
+    "model": "2008",
+    "fueleco": "0.0–6.5 L/100km",
+    "diagnostic": "matched GVG model: 2008"
+  },
+  "peugeot::3008": {
+    "make": "Peugeot",
+    "model": "3008",
+    "fueleco": "1.6–7.0 L/100km",
+    "diagnostic": "matched GVG model: 3008"
+  },
+  "peugeot::4007": {
+    "make": "Peugeot",
+    "model": "4007",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "peugeot::4008": {
+    "make": "Peugeot",
+    "model": "4008",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "peugeot::5008": {
+    "make": "Peugeot",
+    "model": "5008",
+    "fueleco": "5.6 L/100km",
+    "diagnostic": "matched GVG model: 5008"
+  },
+  "peugeot::e2008": {
+    "make": "Peugeot",
+    "model": "E-2008",
+    "fueleco": "0.0–6.5 L/100km",
+    "diagnostic": "matched GVG model: 2008"
+  },
+  "polestar::2": {
+    "make": "Polestar",
+    "model": "2",
+    "fueleco": "0.0 L/100km",
+    "diagnostic": "matched GVG model: 2"
+  },
+  "polestar::3": {
+    "make": "Polestar",
+    "model": "3",
+    "fueleco": "0.0 L/100km",
+    "diagnostic": "matched GVG model: 3"
+  },
+  "polestar::4": {
+    "make": "Polestar",
+    "model": "4",
+    "fueleco": "0.0 L/100km",
+    "diagnostic": "matched GVG model: 4"
+  },
+  "porsche::cayenne": {
+    "make": "Porsche",
+    "model": "Cayenne",
+    "fueleco": "1.9–12.3 L/100km",
+    "diagnostic": "matched GVG model: Cayenne 3"
+  },
+  "porsche::macan": {
+    "make": "Porsche",
+    "model": "Macan",
+    "fueleco": "9.3–10.3 L/100km",
+    "diagnostic": "matched GVG model: Macan"
+  },
+  "porsche::macanturbo": {
+    "make": "Porsche",
+    "model": "Macan Turbo",
+    "fueleco": "9.3–10.3 L/100km",
+    "diagnostic": "matched GVG model: Macan"
+  },
+  "porsche::panamera": {
+    "make": "Porsche",
+    "model": "Panamera",
+    "fueleco": "1.8–11.7 L/100km",
+    "diagnostic": "matched GVG model: Panamera"
+  },
+  "porsche::taycan": {
+    "make": "Porsche",
+    "model": "Taycan",
+    "fueleco": "0.0 L/100km",
+    "diagnostic": "matched GVG model: Taycan"
+  },
+  "proton::exora": {
+    "make": "Proton",
+    "model": "Exora",
+    "fueleco": "8.3 L/100km",
+    "diagnostic": "matched GVG model: Exora"
+  },
+  "proton::preve": {
+    "make": "Proton",
+    "model": "Preve",
+    "fueleco": "7.2–8.0 L/100km",
+    "diagnostic": "matched GVG model: Preve"
+  },
+  "proton::suprima": {
+    "make": "Proton",
+    "model": "Suprima",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "ram::1500": {
+    "make": "RAM",
+    "model": "1500",
+    "fueleco": null,
+    "diagnostic": "make not found in GVG dropdown (tried 'RAM')"
+  },
+  "renault::arkana": {
+    "make": "Renault",
+    "model": "Arkana",
+    "fueleco": "5.9–6.0 L/100km",
+    "diagnostic": "matched GVG model: Arkana"
+  },
+  "renault::koleos": {
+    "make": "Renault",
+    "model": "Koleos",
+    "fueleco": "5.6–8.3 L/100km",
+    "diagnostic": "matched GVG model: Koleos"
+  },
+  "renault::captur": {
+    "make": "Renault",
+    "model": "Captur",
+    "fueleco": "6.6 L/100km",
+    "diagnostic": "matched GVG model: Captur II"
+  },
+  "renault::clio": {
+    "make": "Renault",
+    "model": "Clio",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "renault::laguna": {
+    "make": "Renault",
+    "model": "Laguna",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "renault::latitude": {
+    "make": "Renault",
+    "model": "Latitude",
+    "fueleco": null,
+    "diagnostic": "model not found"
+  },
+  "renault::megane": {
+    "make": "Renault",
+    "model": "Megane",
+    "fueleco": "0.0–8.3 L/100km",
+    "diagnostic": "matched GVG model: Megane"
+  }
+}
